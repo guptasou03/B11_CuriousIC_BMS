@@ -1,0 +1,1306 @@
+** sch_path: /foss/designs/Chipalooza/DESIGN/TOP_level/top_with_def/CIC_BMS_TOP.sch
+.subckt CIC_BMS_TOP B11_BMS_AVDD B11_BMS_AVSS B11_BMS_DVDD B11_BMS_CH_SEL B11_BMS_VREFP B11_BMS_VINN_CH2 B11_BMS_VCM B11_BMS_CLKIN
++ B11_BMS_CLK_FCHOP B11_BMS_IBIAS_5u B11_BMS_DOUT B11_BMS_D_EIS B11_BMS_EN_EIS B11_BMS_CLK_EIS B11_BMS_EIS_RESET B11_BMS_VINP_CH1 B11_BMS_VINN_CH1 1
++ 2 B11_BMS_ATB_SEL_1 B11_BMS_ATB_SEL_0 B11_BMS_ATB_IA_ADC B11_BMS_ATB_SEL_0_PD B11_BMS_ATB_SEL_0_PU B11_BMS_ATB_SEL_1_PD
++ B11_BMS_ATB_SEL_1_PU B11_BMS_CH_SEL_PD B11_BMS_CH_SEL_PU B11_BMS_CLKIN_PD B11_BMS_CLKIN_PU B11_BMS_CLK_EIS_PD B11_BMS_CLK_EIS_PU B11_BMS_CLK_FCHOP_PD
++ B11_BMS_CLK_FCHOP_PU B11_BMS_DOUT_PD B11_BMS_DOUT_PU B11_BMS_DVSS B11_BMS_D_EIS_PD B11_BMS_D_EIS_PU B11_BMS_EIS_RESET_PD B11_BMS_EIS_RESET_PU
++ B11_BMS_EN_EIS_PD B11_BMS_EN_EIS_PU B11_BMS_VINN_CH2_CS B11_BMS_VINN_CH2_IE B11_BMS_VINN_CH2_IN B11_BMS_VINN_CH2_OE B11_BMS_VINN_CH2_PD
++ B11_BMS_VINN_CH2_PDRV0 B11_BMS_VINN_CH2_PDRV1 B11_BMS_VINN_CH2_PU B11_BMS_VINN_CH2_SL B11_BMS_VINP_CH2 B11_BMS_VINP_CH2_CS B11_BMS_VINP_CH2_IE
++ B11_BMS_VINP_CH2_IN B11_BMS_VINP_CH2_OE B11_BMS_VINP_CH2_PD B11_BMS_VINP_CH2_PDRV0 B11_BMS_VINP_CH2_PDRV1 B11_BMS_VINP_CH2_PU B11_BMS_VINP_CH2_SL
+*.PININFO B11_BMS_AVDD:B B11_BMS_AVSS:B B11_BMS_DVDD:B B11_BMS_CH_SEL:I B11_BMS_VREFP:B B11_BMS_VINN_CH2:O B11_BMS_VCM:B
+*+ B11_BMS_CLKIN:I B11_BMS_CLK_FCHOP:I B11_BMS_IBIAS_5u:B B11_BMS_DOUT:I B11_BMS_D_EIS:I B11_BMS_EN_EIS:I B11_BMS_CLK_EIS:I B11_BMS_EIS_RESET:I
+*+ B11_BMS_VINP_CH1:I B11_BMS_VINN_CH1:B 1:O 2:O B11_BMS_ATB_SEL_1:I B11_BMS_ATB_SEL_0:I B11_BMS_ATB_IA_ADC:B B11_BMS_ATB_SEL_0_PD:O
+*+ B11_BMS_ATB_SEL_0_PU:O B11_BMS_ATB_SEL_1_PD:O B11_BMS_ATB_SEL_1_PU:O B11_BMS_CH_SEL_PD:O B11_BMS_CH_SEL_PU:O B11_BMS_CLKIN_PD:O B11_BMS_CLKIN_PU:O
+*+ B11_BMS_CLK_EIS_PD:O B11_BMS_CLK_EIS_PU:O B11_BMS_CLK_FCHOP_PD:O B11_BMS_CLK_FCHOP_PU:O B11_BMS_DOUT_PD:O B11_BMS_DOUT_PU:O B11_BMS_DVSS:B
+*+ B11_BMS_D_EIS_PD:O B11_BMS_D_EIS_PU:O B11_BMS_EIS_RESET_PD:O B11_BMS_EIS_RESET_PU:O B11_BMS_EN_EIS_PD:O B11_BMS_EN_EIS_PU:O B11_BMS_VINN_CH2_CS:O
+*+ B11_BMS_VINN_CH2_IE:O B11_BMS_VINN_CH2_IN:I B11_BMS_VINN_CH2_OE:O B11_BMS_VINN_CH2_PD:O B11_BMS_VINN_CH2_PDRV0:O B11_BMS_VINN_CH2_PDRV1:O
+*+ B11_BMS_VINN_CH2_PU:O B11_BMS_VINN_CH2_SL:O B11_BMS_VINP_CH2:O B11_BMS_VINP_CH2_CS:O B11_BMS_VINP_CH2_IE:O B11_BMS_VINP_CH2_IN:I B11_BMS_VINP_CH2_OE:O
+*+ B11_BMS_VINP_CH2_PD:O B11_BMS_VINP_CH2_PDRV0:O B11_BMS_VINP_CH2_PDRV1:O B11_BMS_VINP_CH2_PU:O B11_BMS_VINP_CH2_SL:O
+x3 net1 net5 net3 net2 net6 net4 B11_BMS_AVDD B11_BMS_AVSS B11_BMS_CH_SEL pkr_cic_bms_afe_mux_4x2
+x4 B11_BMS_AVDD B11_BMS_AVSS net5 buf_1_output B11_BMS_VCM buf1 B11_BMS_EN_EIS DS_cic_bms_afe_iadc_buffer
+x5 B11_BMS_AVDD B11_BMS_AVSS net6 buf_2_output B11_BMS_VCM buf2 B11_BMS_EN_EIS DS_cic_bms_afe_iadc_buffer
+x6 int3 int1 adder int2 B11_BMS_AVDD buf_1_output B11_BMS_DOUT buf_2_output net7 B11_BMS_AVSS B11_BMS_DVDD B11_BMS_AVSS
++ B11_BMS_CLKIN B11_BMS_VREFP B11_BMS_VCM phi1 B11_BMS_AVSS DS_cic_bms_afe_iadc_dsm
+x7 B11_BMS_AVDD B11_BMS_IBIAS_5u B11_BMS_AVSS buf2 adder EIS int3 int2 int1 CCIA1 DSL2 CCIA2 buf1 DSL1 current_gen
+x9 B11_BMS_VINP_CH1 1 B11_BMS_VINP_CH2_IN B11_BMS_VINN_CH1 2 B11_BMS_VINN_CH2_IN B11_BMS_AVDD B11_BMS_AVSS B11_BMS_CH_SEL
++ pkr_cic_bms_afe_mux_4x2
+x8 B11_BMS_AVSS B11_BMS_AVDD B11_BMS_VREFP B11_BMS_CLK_EIS B11_BMS_D_EIS B11_BMS_EIS_RESET 1 2 EIS B11_BMS_DVDD B11_BMS_EN_EIS
++ B11_BMS_AVSS pkr_cic_bms_afe_EIS
+x10 B11_BMS_AVDD B11_BMS_AVSS B11_BMS_ATB_SEL_0 B11_BMS_AVSS B11_BMS_ATB_SEL_1 buf_2_output B11_BMS_ATB_IA_ADC buf_1_output phi1
++ pkr_cic_bms_afe_mux_4x1
+x1 B11_BMS_AVSS B11_BMS_VINN_CH1 net2 B11_BMS_VINP_CH1 B11_BMS_AVDD net1 B11_BMS_VCM net11 DSL1 net10 B11_BMS_EN_EIS B11_BMS_DVDD
++ CCIA1 cic_bms_inst_amp_top
+x2 B11_BMS_AVSS B11_BMS_VINN_CH2_IN net4 B11_BMS_VINP_CH2_IN B11_BMS_AVDD net3 B11_BMS_VCM net8 DSL2 net9 B11_BMS_EN_EIS
++ B11_BMS_DVDD CCIA2 cic_bms_inst_amp_top
+x11 net8 net12 net13 B11_BMS_DVDD B11_BMS_CLK_FCHOP B11_BMS_AVSS net14 net15 net16 net9 net17
++ SG_B11_cic_bms_afe_non_overlapping_clk
+x12 net11 net18 net19 B11_BMS_DVDD B11_BMS_CLK_FCHOP B11_BMS_AVSS net20 net21 net22 net10 net23
++ SG_B11_cic_bms_afe_non_overlapping_clk
+* noconn B11_BMS_ATB_SEL_0_PD
+* noconn B11_BMS_ATB_SEL_0_PU
+* noconn B11_BMS_ATB_SEL_1_PD
+* noconn B11_BMS_ATB_SEL_1_PU
+* noconn B11_BMS_CH_SEL_PD
+* noconn B11_BMS_CH_SEL_PU
+* noconn B11_BMS_CLKIN_PD
+* noconn B11_BMS_CLKIN_PU
+* noconn B11_BMS_CLK_EIS_PD
+* noconn B11_BMS_CLK_EIS_PU
+* noconn B11_BMS_CLK_FCHOP_PD
+* noconn B11_BMS_CLK_FCHOP_PU
+* noconn B11_BMS_DOUT_PD
+* noconn B11_BMS_DOUT_PU
+* noconn B11_BMS_D_EIS_PD
+* noconn B11_BMS_D_EIS_PU
+* noconn B11_BMS_EIS_RESET_PD
+* noconn B11_BMS_EIS_RESET_PU
+* noconn B11_BMS_EN_EIS_PD
+* noconn B11_BMS_EN_EIS_PU
+* noconn B11_BMS_VINN_CH2_CS
+* noconn B11_BMS_VINN_CH2_IE
+* noconn B11_BMS_VINN_CH2_OE
+* noconn B11_BMS_VINN_CH2_PD
+* noconn B11_BMS_VINN_CH2_PDRV0
+* noconn B11_BMS_VINN_CH2_PDRV1
+* noconn B11_BMS_VINN_CH2_PU
+* noconn B11_BMS_VINN_CH2_SL
+* noconn B11_BMS_VINP_CH2
+* noconn B11_BMS_VINP_CH2_CS
+* noconn B11_BMS_VINP_CH2_IE
+* noconn B11_BMS_VINP_CH2_OE
+* noconn B11_BMS_VINP_CH2_PD
+* noconn B11_BMS_VINP_CH2_PDRV0
+* noconn B11_BMS_VINP_CH2_PDRV1
+* noconn B11_BMS_VINP_CH2_PU
+* noconn B11_BMS_VINP_CH2_SL
+* noconn B11_BMS_VINN_CH2_IN
+* noconn B11_BMS_VINN_CH2
+.ends
+
+* expanding   symbol:  TOP_LEVEL/MUX/mux_diffrential/pkr_cic_bms_afe_mux_4x2.sym # of pins=9
+** sym_path: /foss/designs/TOP_LEVEL/MUX/mux_diffrential/pkr_cic_bms_afe_mux_4x2.sym
+** sch_path: /foss/designs/TOP_LEVEL/MUX/mux_diffrential/pkr_cic_bms_afe_mux_4x2.sch
+.subckt pkr_cic_bms_afe_mux_4x2 INP1 VOP INP2 INN1 VON INN2 AVDD AVSS SEL
+*.PININFO INP1:I INP2:I INN1:I INN2:I VOP:O VON:O SEL:I AVDD:B AVSS:B
+x1 AVDD SEL_BAR INN2 VON AVSS rr_cic_bms_afe_iadc_tg_switch
+x2 AVDD SEL INN1 VON AVSS rr_cic_bms_afe_iadc_tg_switch
+x3 AVDD SEL_BAR INP2 VOP AVSS rr_cic_bms_afe_iadc_tg_switch
+x4 AVDD SEL INP1 VOP AVSS rr_cic_bms_afe_iadc_tg_switch
+x5 AVDD SEL_BAR SEL AVSS sa_cic_bms_afe_iadc_quantizer_inv1x
+.ends
+
+
+* expanding   symbol:  TOP_LEVEL/Buffer/DS_cic_bms_afe_iadc_buffer.sym # of pins=7
+** sym_path: /foss/designs/TOP_LEVEL/Buffer/DS_cic_bms_afe_iadc_buffer.sym
+** sch_path: /foss/designs/TOP_LEVEL/Buffer/DS_cic_bms_afe_iadc_buffer.sch
+.subckt DS_cic_bms_afe_iadc_buffer AVDD AVSS Vinn Vout Vcm ibias_n_5u mode_sel
+*.PININFO Vinn:I Vcm:I AVDD:I AVSS:I Vout:O ibias_n_5u:I mode_sel:I
+x2 AVDD mode_sel net3 net2 AVSS rrao_cic_bms_afe_iadc_tg_switch
+x4 AVDD mode_sel_b mode_sel AVSS sa_cic_bms_afe_iadc_quantizer_inv1x
+x1 AVDD Vinn net2 Vout ibias_n_5u AVSS sa_cic_bms_afe_iadc_buffer_ota
+XR1 net1 net2 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=27e-6
+XR2 Vout net1 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=27e-6
+XR3 net3 Vcm AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=1e-6
+x3 AVDD mode_sel_b net2 Vout AVSS rrao_cic_bms_afe_iadc_tg_switch
+.ends
+
+
+* expanding   symbol:  TOP_LEVEL/DSM/DS_cic_bms_afe_iadc_dsm.sym # of pins=17
+** sym_path: /foss/designs/TOP_LEVEL/DSM/DS_cic_bms_afe_iadc_dsm.sym
+** sch_path: /foss/designs/TOP_LEVEL/DSM/DS_cic_bms_afe_iadc_dsm.sch
+.subckt DS_cic_bms_afe_iadc_dsm ibiasp_5u_int3 ibiasp_5u_int1 ibiasp_5u_adder ibiasp_5u_int2 AVDD Vinp_adc Dout Vinn_adc Dout_b
++ AVSS DVDD Vrefn_adc clk_in Vrefp_adc Vcm_adc phi1 DVSS
+*.PININFO AVDD:I AVSS:I Vinp_adc:I Vinn_adc:I Dout:O Dout_b:O Vcm_adc:I Vrefp_adc:I Vrefn_adc:I ibiasp_5u_int1:I ibiasp_5u_int2:I
+*+ ibiasp_5u_int3:I ibiasp_5u_adder:I DVDD:I clk_in:I phi1:O DVSS:I
+x1 AVDD Vinp_adc Vop1 Vinn_adc AVSS Von1 phi1 Dout Vop2 phi2 Dout_b Von2 Vrefp_adc Vrefn_adc Vop3 Vcm_adc ibiasp_5u_int1 Von3
++ ibiasp_5u_int3 ibiasp_5u_int2 DS_cic_bms_afe_iadc_dsm_loop_filter
+x2 ibiasp_5u_adder Vinp_adc Vop3 Vop1 AVDD phi2 Viqp Vcm_adc phi1 Viqn AVSS Von1 Von2 Von3 Vinn_adc Vop2 sa_cic_bms_afe_iadc_adder
+x3 AVDD Dout Dout_b Viqp phi1_b AVSS Viqn sa_cic_bms_afe_iadc_quantizer
+x4 phi1 net4 net2 DVDD clk_in DVSS phi1_b net1 net3 phi2 net5 SG_B11_cic_bms_afe_non_overlapping_clk
+* noconn #net1
+* noconn #net2
+* noconn #net3
+* noconn #net4
+* noconn #net5
+.ends
+
+
+* expanding   symbol:  TOP_LEVEL/Current_gen/current_gen.sym # of pins=14
+** sym_path: /foss/designs/TOP_LEVEL/Current_gen/current_gen.sym
+** sch_path: /foss/designs/TOP_LEVEL/Current_gen/current_gen.sch
+.subckt current_gen vdd ibias_n_5u vss ibias_p_5u<5> ibias_p_5u<4> ibias_p_5u<0> ibias_p_5u<3> ibias_p_5u<2> ibias_p_5u<1>
++ ibias_p_5u<9> ibias_p_5u<8> ibias_p_5u<7> ibias_p_5u<6> ibias_p_5u<10>
+*.PININFO ibias_n_5u:I vdd:B vss:B ibias_p_5u<5>:O ibias_p_5u<4>:O ibias_p_5u<3>:O ibias_p_5u<2>:O ibias_p_5u<1>:O ibias_p_5u<0>:O
+*+ ibias_p_5u<9>:O ibias_p_5u<8>:O ibias_p_5u<7>:O ibias_p_5u<6>:O ibias_p_5u<10>:O
+M1 ibias_n_5u ibias_n_5u vn1 vss nfet_05v0 L=1u W=5u nf=1
+M2 vp1 ibias_n_5u net1 vss nfet_05v0 L=1u W=5u nf=1
+M3 vp1 vp1 vp vdd pfet_05v0 L=1u W=5u nf=1
+M4 ibias_p_5u<5> vp1 net2 vdd pfet_05v0 L=1u W=5u nf=1
+M5 vn1 vn1 vss vss nfet_05v0 L=1u W=5u nf=1
+M6 net1 vn1 vss vss nfet_05v0 L=1u W=5u nf=1
+M7 vp vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+M8 net2 vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+M9 ibias_p_5u<4> vp1 net3 vdd pfet_05v0 L=1u W=5u nf=1
+M10 net3 vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+M11 ibias_p_5u<3> vp1 net4 vdd pfet_05v0 L=1u W=5u nf=1
+M12 net4 vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+M13 ibias_p_5u<2> vp1 net5 vdd pfet_05v0 L=1u W=5u nf=1
+M14 net5 vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+M15 ibias_p_5u<1> vp1 net6 vdd pfet_05v0 L=1u W=5u nf=1
+M16 net6 vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+M17 ibias_p_5u<0> vp1 net7 vdd pfet_05v0 L=1u W=5u nf=1
+M18 net7 vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+M19 vss ibias_n_5u vss vss nfet_05v0 L=1u W=5u nf=1 m=2
+M20 vss vn1 vss vss nfet_05v0 L=1u W=5u nf=1 m=2
+M21 vdd vp1 vdd vdd pfet_05v0 L=1u W=5u nf=1 m=2
+M22 vdd vp vdd vdd pfet_05v0 L=1u W=5u nf=1 m=2
+XC1 vdd vp cap_mim_2f0fF c_width=12e-6 c_length=12e-6
+M23 ibias_p_5u<9> vp1 net8 vdd pfet_05v0 L=1u W=5u nf=1
+M24 net8 vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+M25 ibias_p_5u<8> vp1 net9 vdd pfet_05v0 L=1u W=5u nf=1
+M26 net9 vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+M27 ibias_p_5u<7> vp1 net10 vdd pfet_05v0 L=1u W=5u nf=1
+M28 net10 vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+M29 ibias_p_5u<6> vp1 net11 vdd pfet_05v0 L=1u W=5u nf=1
+M30 net11 vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+XC3 vdd vp1 cap_mim_2f0fF c_width=12e-6 c_length=12e-6
+XC2 vdd vp cap_mim_2f0fF c_width=20e-6 c_length=12e-6
+M31 ibias_p_5u<10> vp1 net12 vdd pfet_05v0 L=1u W=5u nf=1
+M32 net12 vp vdd vdd pfet_05v0 L=1u W=5u nf=1
+.ends
+
+
+* expanding   symbol:  TOP_LEVEL/EIS/pkr_cic_bms_afe_EIS.sym # of pins=12
+** sym_path: /foss/designs/TOP_LEVEL/EIS/pkr_cic_bms_afe_EIS.sym
+** sch_path: /foss/designs/TOP_LEVEL/EIS/pkr_cic_bms_afe_EIS.sch
+.subckt pkr_cic_bms_afe_EIS AVSS AVDD VREF clk_in DATA_in reset vout1 vout2 ibias_5u DVDD EIS_on DVSS
+*.PININFO reset:I DATA_in:I VREF:I AVDD:I AVSS:I clk_in:I ibias_5u:I vout1:O vout2:O DVDD:I EIS_on:I DVSS:I
+x5 AVDD VOUT_buffer VOUT_buffer AVSS net2 ibias_5u pkr_eis_DAC_buffer_w_bias
+x6 D_in_bar DVDD DATA_in D_in DVSS pi1 pkr_eis_control_logic
+M2 a VOUT_buffer b AVSS nfet_05v0 L=0.60u W=5u nf=1 m=51
+x1 reset net2 VREF AVDD AVSS D_in D_in_bar pi2 pkr_cic_bms_afe_eis_2c_DAC
+XR1 net1 b AVSS ppolyf_u_1k_6p0 r_width=4e-6 r_length=1e-6
+x3 pi1 net3 net4 DVDD clk_in DVSS net5 net6 net7 pi2 net8 SG_B11_cic_bms_afe_non_overlapping_clk
+x2 AVDD EIS_on a vout1 AVSS rr_cic_bms_afe_iadc_tg_switch_EIS
+x4 AVDD EIS_on net1 vout2 AVSS rr_cic_bms_afe_iadc_tg_switch_EIS
+M7 AVSS AVSS AVSS AVSS nfet_05v0 L=4u W=1u nf=1 m=4
+M6 AVDD AVDD AVDD AVDD pfet_05v0 L=2u W=4u nf=1 m=3
+M11 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=4u nf=1 m=3
+.ends
+
+
+* expanding   symbol:  TOP_LEVEL/MUX/mux4_1/pkr_cic_bms_afe_mux_4x1.sym # of pins=9
+** sym_path: /foss/designs/TOP_LEVEL/MUX/mux4_1/pkr_cic_bms_afe_mux_4x1.sym
+** sch_path: /foss/designs/TOP_LEVEL/MUX/mux4_1/pkr_cic_bms_afe_mux_4x1.sch
+.subckt pkr_cic_bms_afe_mux_4x1 AVDD AVSS SEL S1 SEL2 S2 VOUT S3 S4
+*.PININFO S1:I S2:I S3:I S4:I SEL:I AVDD:B AVSS:B VOUT:O SEL2:I
+x1 AVDD SEL S1 VOP AVSS rr_cic_bms_afe_iadc_tg_switch
+x2 AVDD SEL_BAR S2 VOP AVSS rr_cic_bms_afe_iadc_tg_switch
+x3 AVDD SEL S3 VON AVSS rr_cic_bms_afe_iadc_tg_switch
+x4 AVDD SEL_BAR S4 VON AVSS rr_cic_bms_afe_iadc_tg_switch
+x5 AVDD SEL2 VOP VOUT AVSS rr_cic_bms_afe_iadc_tg_switch
+x6 AVDD SEL2_BAR VON VOUT AVSS rr_cic_bms_afe_iadc_tg_switch
+M3 SEL_BAR SEL AVDD AVDD pfet_05v0 L=0.60u W=4u nf=2
+M4 SEL_BAR SEL AVSS AVSS nfet_05v0 L=0.60u W=2u nf=1
+M1 SEL2_BAR SEL2 AVDD AVDD pfet_05v0 L=0.60u W=4u nf=2
+M2 SEL2_BAR SEL2 AVSS AVSS nfet_05v0 L=0.60u W=2u nf=1
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA_and_DSL/cic_bms_inst_amp_top.sym # of pins=13
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA_and_DSL/cic_bms_inst_amp_top.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA_and_DSL/cic_bms_inst_amp_top.sch
+.subckt cic_bms_inst_amp_top AVSS vinn von vinp AVDD vop vcom phi1 ibias_dsl_5uA phi2 EIS_on DVDD ibias_ccia_5uA
+*.PININFO vinn:I vinp:I vcom:I AVDD:I phi1:I phi2:I ibias_dsl_5uA:I von:O vop:O AVSS:I EIS_on:I DVDD:I ibias_ccia_5uA:I
+x1 AVSS vinn von vinp AVDD vop vcom phi1 ibias_ccia_5uA phi2 EIS_on DVDD DS_cic_bms_CCIA
+x2 AVSS von vinp vop AVDD vinn phi1 ibias_dsl_5uA phi2 EIS_on DVDD NS_cic_bms_ccia_dsl_int
+.ends
+
+
+* expanding   symbol:  SG_B11/SG_B11_cic_bms_afe_non_overlapping_clk.sym # of pins=11
+** sym_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_non_overlapping_clk.sym
+** sch_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_non_overlapping_clk.sch
+.subckt SG_B11_cic_bms_afe_non_overlapping_clk pi1 pi1advb pi1adv VDD clk_in VSS pi1b pi2b pi2adv pi2 pi2advb
+*.PININFO pi1b:O pi2b:O clk_in:I pi1advb:O pi2advb:O pi1adv:O pi2adv:O pi1:O pi2:O VDD:B VSS:B
+x7 VDD net1 clk_in VSS SG_B11_cic_bms_afe_inv_1x
+x15 VDD pi1adv net7 VSS SG_B11_cic_bms_afe_inv_1x
+x16 VDD FN2 pi1adv VSS SG_B11_cic_bms_afe_inv_1x
+x17 VDD pi1advb pi1adv VSS SG_B11_cic_bms_afe_inv_1x
+x4 VDD pi1 net9 VSS SG_B11_cic_bms_afe_inv_1x
+x18 VDD pi2adv net2 VSS SG_B11_cic_bms_afe_inv_1x
+x21 VDD FN1 pi2adv VSS SG_B11_cic_bms_afe_inv_1x
+x22 VDD pi2advb pi2adv VSS SG_B11_cic_bms_afe_inv_1x
+x3 VDD net5 FN1 net6 VSS SG_B11_cic_bms_afe_nand
+x19 VDD FN2 net8 VSS SG_B11_cic_bms_afe_delay_block_3n
+x1 VDD FN1 net11 VSS SG_B11_cic_bms_afe_delay_block_3n
+x2 VDD net7 net6 VSS SG_B11_cic_bms_afe_delay_block_5V
+x5 VDD net4 net9 VSS SG_B11_cic_bms_afe_inv_2x
+x9 VDD net4 pi1b VSS SG_B11_cic_bms_afe_inv_2x
+x10 VDD net12 pi2b VSS SG_B11_cic_bms_afe_inv_2x
+x13 VDD net12 net3 VSS SG_B11_cic_bms_afe_inv_2x
+x14 VDD net3 pi2 VSS SG_B11_cic_bms_afe_inv_4x
+x12 VDD net5 net1 VSS SG_B11_cic_bms_afe_inv_1x
+x6 VDD net1 FN2 net10 VSS SG_B11_cic_bms_afe_nand
+x20 VDD net2 net10 VSS SG_B11_cic_bms_afe_delay_block_5V
+x8 VDD net8 net7 net4 VSS SG_B11_cic_bms_afe_nand
+x11 VDD net11 net2 net12 VSS SG_B11_cic_bms_afe_nand
+.ends
+
+
+* expanding   symbol:  dsm/dsm/rr_cic_bms_afe_iadc_tg_switch.sym # of pins=5
+** sym_path: /foss/designs/dsm/dsm/rr_cic_bms_afe_iadc_tg_switch.sym
+** sch_path: /foss/designs/dsm/dsm/rr_cic_bms_afe_iadc_tg_switch.sch
+.subckt rr_cic_bms_afe_iadc_tg_switch AVDD Vctrl sw_in sw_out AVSS
+*.PININFO sw_in:I sw_out:O Vctrl:I AVDD:I AVSS:I
+M1 sw_in Vctrl sw_out AVSS nfet_05v0 L=0.60u W=1.2u nf=1
+M2 sw_out Vctrl_b sw_in AVDD pfet_05v0 L=0.50u W=2u nf=2 m=2
+M3 Vctrl_b Vctrl AVDD AVDD pfet_05v0 L=0.60u W=4u nf=2
+M4 Vctrl_b Vctrl AVSS AVSS nfet_05v0 L=0.60u W=2u nf=1
+.ends
+
+
+* expanding   symbol:  dsm/dsm/sa_cic_bms_afe_iadc_quantizer_inv1x.sym # of pins=4
+** sym_path: /foss/designs/dsm/dsm/sa_cic_bms_afe_iadc_quantizer_inv1x.sym
+** sch_path: /foss/designs/dsm/dsm/sa_cic_bms_afe_iadc_quantizer_inv1x.sch
+.subckt sa_cic_bms_afe_iadc_quantizer_inv1x AVDD Vout Vin AVSS
+*.PININFO Vin:I AVDD:I AVSS:I Vout:O
+M1 Vout Vin AVSS AVSS nfet_05v0 L=0.60u W=2u nf=1
+M2 Vout Vin AVDD AVDD pfet_05v0 L=0.6u W=4u nf=2 m=2
+.ends
+
+
+* expanding   symbol:  Design/rrao_cic_bms_afe_iadc_tg_switch.sym # of pins=5
+** sym_path: /foss/designs/Design/rrao_cic_bms_afe_iadc_tg_switch.sym
+** sch_path: /foss/designs/Design/rrao_cic_bms_afe_iadc_tg_switch.sch
+.subckt rrao_cic_bms_afe_iadc_tg_switch AVDD Vctrl sw_in sw_out AVSS
+*.PININFO sw_in:I sw_out:O Vctrl:I AVDD:I AVSS:I
+M1 sw_in Vctrl sw_out AVSS nfet_05v0 L=0.60u W=1.2u nf=1
+M2 sw_out net1 sw_in AVDD pfet_05v0 L=0.50u W=2u nf=1 m=4
+x2 AVDD net1 Vctrl AVSS sa_cic_bms_afe_iadc_quantizer_inv1x
+.ends
+
+
+* expanding   symbol:  Design/sa_cic_bms_afe_iadc_buffer_ota.sym # of pins=6
+** sym_path: /foss/designs/Design/sa_cic_bms_afe_iadc_buffer_ota.sym
+** sch_path: /foss/designs/Design/sa_cic_bms_afe_iadc_buffer_ota.sch
+.subckt sa_cic_bms_afe_iadc_buffer_ota AVDD Vip Vin Vout ibias_n_5u AVSS
+*.PININFO AVDD:I AVSS:I Vip:I ibias_n_5u:I Vout:O Vin:I
+M1 vn2 ibias_n_5u AVSS AVSS nfet_05v0 L=2u W=3u nf=1 m=16
+M2 ibias_n_5u ibias_n_5u AVSS AVSS nfet_05v0 L=2u W=3u nf=1
+M3 vn1 Vin vn2 AVSS nfet_05v0 L=2u W=30u nf=6 m=3
+M4 VX Vip vn2 AVSS nfet_05v0 L=2u W=30u nf=6 m=3
+M5 VX vn1 AVDD AVDD pfet_05v0 L=2u W=30u nf=3 m=4
+M6 vn1 vn1 AVDD AVDD pfet_05v0 L=2u W=30u nf=3 m=4
+M8 Vout VX AVDD AVDD pfet_05v0 L=2u W=30u nf=6 m=8
+M10 Vout ibias_n_5u AVSS AVSS nfet_05v0 L=2u W=3u nf=1 m=82
+XC4 net1 VX cap_mim_2f0fF c_width=5e-6 c_length=5e-6 m=27
+M7 AVDD AVDD AVDD AVDD pfet_05v0 L=0.5u W=10u nf=1 m=4
+M9 AVSS AVSS AVSS AVSS nfet_05v0 L=0.6u W=5u nf=1 m=6
+M11 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=3u nf=1 m=22
+XR38 Vout net1 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=3e-6
+.ends
+
+
+* expanding   symbol:  dsm/loop_filter/DS_cic_bms_afe_iadc_dsm_loop_filter.sym # of pins=20
+** sym_path: /foss/designs/dsm/loop_filter/DS_cic_bms_afe_iadc_dsm_loop_filter.sym
+** sch_path: /foss/designs/dsm/loop_filter/DS_cic_bms_afe_iadc_dsm_loop_filter.sch
+.subckt DS_cic_bms_afe_iadc_dsm_loop_filter AVDD Vinp Vop1 Vinn AVSS Von1 phi1 Dout Vop2 phi2 Dout_b Von2 Vrefp Vrefn Vop3 Vcm
++ ibiasp_5u_int1 Von3 ibiasp_5u_int3 ibiasp_5u_int2
+*.PININFO Vinp:I Vinn:I phi1:I phi2:I Vcm:I Vrefp:I Vrefn:I Dout:I Dout_b:I AVDD:I AVSS:I Vop1:O Vop2:O Vop3:O Von3:O Von2:O
+*+ Von1:O ibiasp_5u_int2:I ibiasp_5u_int1:I ibiasp_5u_int3:I
+x2 ibiasp_5u_int1 Vinp Vcm Vrefp Vrefn Vop1 phi2 Von1 phi1 Dout Dout_b Vinn AVDD AVSS sa_cic_bms_afe_iadc_first_int
+x1 AVDD Vop2 AVSS Von2 Von1 Vop1 ibiasp_5u_int2 Vcm phi1 phi2 NS_cic_bms_afe_iadc_2nd_int
+x3 AVDD Vop3 AVSS Von3 Von2 Vop2 ibiasp_5u_int3 Vcm phi1 phi2 NS_cic_bms_afe_iadc_3rd_int
+.ends
+
+
+* expanding   symbol:  dsm/Adder/sa_cic_bms_afe_iadc_adder.sym # of pins=16
+** sym_path: /foss/designs/dsm/Adder/sa_cic_bms_afe_iadc_adder.sym
+** sch_path: /foss/designs/dsm/Adder/sa_cic_bms_afe_iadc_adder.sch
+.subckt sa_cic_bms_afe_iadc_adder ibiasp_5u_adder Vinp4 Vinp3 Vinp1 AVDD phi_samp Vop_adder Vcm phi_add Von_adder AVSS Vinn1 Vinn2
++ Vinn3 Vinn4 Vinp2
+*.PININFO Vinp1:I Vinn1:I Vinp2:I Vinn2:I Vinp3:I Vinp4:I Vinn3:I Vinn4:I Vop_adder:O Von_adder:O Vcm:I phi_samp:I phi_add:I
+*+ AVDD:I AVSS:I ibiasp_5u_adder:I
+x2 net5 net3 sa_cic_bms_afe_iadc_mimcap_900fF
+x3 net2 net5 sa_cic_bms_afe_iadc_mimcap_750fF
+x6 net7 net8 sa_cic_bms_afe_iadc_mimcap_900fF
+x7 net9 net7 sa_cic_bms_afe_iadc_mimcap_750fF
+x8 net7 net10 sa_cic_bms_afe_iadc_mimcap_500fF
+x9 Vop_adder net5 sa_cic_bms_afe_iadc_mimcap_500fF
+x10 Von_adder net7 sa_cic_bms_afe_iadc_mimcap_500fF
+x13 AVSS phi_add net1 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x15 AVSS phi_add net2 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x17 AVSS phi_add net3 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x19 AVSS phi_add net4 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x12 AVDD phi_samp Vinp4 net1 AVSS rr_cic_bms_afe_iadc_tg_switch
+x14 AVDD phi_samp Vinp3 net2 AVSS rr_cic_bms_afe_iadc_tg_switch
+x16 AVDD phi_samp Vinp2 net3 AVSS rr_cic_bms_afe_iadc_tg_switch
+x18 AVDD phi_samp Vinp1 net4 AVSS rr_cic_bms_afe_iadc_tg_switch
+x20 AVSS phi_samp net5 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x21 AVSS phi_samp net7 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x22 AVSS phi_add net6 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x23 AVDD phi_samp Vinn1 net6 AVSS rr_cic_bms_afe_iadc_tg_switch
+x24 AVSS phi_add net8 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x25 AVDD phi_samp Vinn2 net8 AVSS rr_cic_bms_afe_iadc_tg_switch
+x26 AVSS phi_add net9 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x27 AVDD phi_samp Vinn3 net9 AVSS rr_cic_bms_afe_iadc_tg_switch
+x28 AVSS phi_add net10 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x29 AVDD phi_samp Vinn4 net10 AVSS rr_cic_bms_afe_iadc_tg_switch
+x30 AVSS phi_samp Vop_adder net5 rr_cic_bms_afe_iadc_vcm_switch
+x31 AVSS phi_samp Von_adder net7 rr_cic_bms_afe_iadc_vcm_switch
+x11 ibiasp_5u_adder Vop_adder net7 AVSS Von_adder net5 AVDD Vcm rrao_cic_bms_afe_iadc_ota_with_cmfb
+x4 net5 net1 sa_cic_bms_afe_iadc_mimcap_500fF
+x1 net5 net4 sa_cic_bms_afe_iadc_mimcap_750fF_v2
+x5 net7 net6 sa_cic_bms_afe_iadc_mimcap_750fF_v2
+.ends
+
+
+* expanding   symbol:  dsm/quantizer/sa_cic_bms_afe_iadc_quantizer.sym # of pins=7
+** sym_path: /foss/designs/dsm/quantizer/sa_cic_bms_afe_iadc_quantizer.sym
+** sch_path: /foss/designs/dsm/quantizer/sa_cic_bms_afe_iadc_quantizer.sch
+.subckt sa_cic_bms_afe_iadc_quantizer AVDD Dout Dout_b Vinp CLK AVSS Vinn
+*.PININFO Vinn:I Vinp:I AVSS:I AVDD:I CLK:I Dout_b:O Dout:O
+M1 Vx Vinn VG AVSS nfet_05v0 L=0.60u W=2u nf=1
+M2 Vy Vinp VG AVSS nfet_05v0 L=0.60u W=2u nf=1
+M3 Vop Von Vx AVSS nfet_05v0 L=0.60u W=2u nf=1
+M4 Von Vop Vy AVSS nfet_05v0 L=0.60u W=2u nf=1
+M5 Vop Von AVDD AVDD pfet_05v0 L=0.6u W=4u nf=2
+M6 Von Vop AVDD AVDD pfet_05v0 L=0.6u W=4u nf=2
+M7 Vop CLK AVDD AVDD pfet_05v0 L=0.6u W=4u nf=2
+M8 Von CLK AVDD AVDD pfet_05v0 L=0.6u W=4u nf=2
+M9 Vx CLK AVDD AVDD pfet_05v0 L=0.6u W=4u nf=2
+M10 Vy CLK AVDD AVDD pfet_05v0 L=0.6u W=4u nf=2
+M11 VG CLK AVSS AVSS nfet_05v0 L=0.60u W=2u nf=1
+M12 Dout Vop_b AVSS AVSS nfet_05v0 L=0.60u W=6u nf=2
+M14 Dout Dout_b AVSS AVSS nfet_05v0 L=0.60u W=2u nf=1
+M15 Dout Dout_b AVDD AVDD pfet_05v0 L=0.6u W=4u nf=2 m=2
+M16 Dout_b Dout AVSS AVSS nfet_05v0 L=0.60u W=2u nf=1
+M17 Dout_b Dout AVDD AVDD pfet_05v0 L=0.6u W=4u nf=2 m=2
+M20 Vop_b Vop AVSS AVSS nfet_05v0 L=0.60u W=2u nf=1
+M21 Vop_b Vop AVDD AVDD pfet_05v0 L=0.6u W=4u nf=2 m=2
+M22 Dout_b Von_b AVSS AVSS nfet_05v0 L=0.60u W=6u nf=2
+M23 Von_b Von AVSS AVSS nfet_05v0 L=0.60u W=2u nf=1
+M24 Von_b Von AVDD AVDD pfet_05v0 L=0.6u W=4u nf=2 m=2
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_DAC_buffer_w_bias.sym # of pins=6
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_DAC_buffer_w_bias.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_DAC_buffer_w_bias.sch
+.subckt pkr_eis_DAC_buffer_w_bias AVDD VINN VOUT AVSS VINP ibias_5u
+*.PININFO AVDD:B AVSS:B VINP:I VINN:I VOUT:O ibias_5u:I
+x1 AVDD VINN VOUT VBN1 AVSS VINP pkr_cic_bms_afe_eis_buffer
+x2 AVDD AVSS ibias_5u VBN1 rrao_cic_bms_afe_iadc_biasing_ckt
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_control_logic.sym # of pins=6
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_control_logic.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_control_logic.sch
+.subckt pkr_eis_control_logic D_IN_BAR DVDD DATA_IN D_IN AVSS PI1
+*.PININFO DATA_IN:I PI1:I DVDD:B AVSS:B D_IN:O D_IN_BAR:O
+x3 DVDD PI1 DATA_IN D_IN AVSS SG_B11_cic_bms_afe_nand
+x5 DVDD D_IN_BAR net1 AVSS SG_B11_cic_bms_afe_inv_1x
+x6 DVDD PI1 net2 net1 AVSS SG_B11_cic_bms_afe_nand
+x4 DVDD net2 DATA_IN AVSS SG_B11_cic_bms_afe_inv_1x
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Pavan/eis_designs/pkr_cic_bms_afe_eis_2c_DAC.sym # of pins=8
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_cic_bms_afe_eis_2c_DAC.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_cic_bms_afe_eis_2c_DAC.sch
+.subckt pkr_cic_bms_afe_eis_2c_DAC reset VC2 VREF AVDD AVSS D_in D_in_bar pi2
+*.PININFO VC2:O reset:I D_in:I VREF:I AVDD:B AVSS:B pi2:I D_in_bar:I
+x1 D_in D_in_bar pi2 reset AVDD VC2 VREF AVSS pkr_eis_2c_DAC
+.ends
+
+
+* expanding   symbol:  TOP_LEVEL/EIS/rr_cic_bms_afe_iadc_tg_switch_EIS.sym # of pins=5
+** sym_path: /foss/designs/TOP_LEVEL/EIS/rr_cic_bms_afe_iadc_tg_switch_EIS.sym
+** sch_path: /foss/designs/TOP_LEVEL/EIS/rr_cic_bms_afe_iadc_tg_switch_EIS.sch
+.subckt rr_cic_bms_afe_iadc_tg_switch_EIS AVDD Vctrl sw_in sw_out AVSS
+*.PININFO sw_in:I sw_out:O Vctrl:I AVDD:I AVSS:I
+M1 sw_in Vctrl sw_out AVSS nfet_05v0 L=0.60u W=1.2u nf=1
+M2 sw_out Vctrl_b sw_in AVDD pfet_05v0 L=0.50u W=2u nf=2 m=2
+M3 Vctrl_b Vctrl AVDD AVDD pfet_05v0 L=0.60u W=4u nf=2
+M4 Vctrl_b Vctrl AVSS AVSS nfet_05v0 L=0.60u W=2u nf=1
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA/DS_cic_bms_CCIA.sym # of pins=12
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA/DS_cic_bms_CCIA.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA/DS_cic_bms_CCIA.sch
+.subckt DS_cic_bms_CCIA AVSS vinn von vinp AVDD vop vcom phi1 ibias_5uA phi2 EIS_on DVDD
+*.PININFO vinn:I vinp:I vcom:I AVSS:I phi1:I phi2:I ibias_5uA:I von:O vop:O AVDD:I EIS_on:I DVDD:I
+x3 net4 vcom DS_cic_bms_pseudo_res
+x8 DVDD AVSS net6 net5 phi1 phi2 von vop DS_cic_bms_afe_iadc_chopper
+x5 AVDD EIS_off EIS_on AVSS sa_cic_bms_afe_iadc_quantizer_inv1x
+x12 AVDD EIS_off net3 net8 AVSS rrao_cic_bms_afe_iadc_tg_switch
+x10 net3 net5 DS_cic_bms_CCIA_feedback_cap_60f
+x6 net8 net5 DS_cic_bms_CCIA_feedback_cap_1_74p
+x14 net2 net4 DS_cic_bms_CCIA_input_cap_1_8p
+x11 AVDD EIS_off net4 net7 AVSS rrao_cic_bms_afe_iadc_tg_switch
+x7 net7 net6 DS_cic_bms_CCIA_feedback_cap_1_74p
+x9 net4 net6 DS_cic_bms_CCIA_feedback_cap_60f
+x15 DVDD AVSS vinn vinp phi1 phi2 net1 net2 DS_cic_bms_afe_iadc_chopper
+x4 net1 net3 DS_cic_bms_CCIA_input_cap_1_8p
+x2 net3 vcom DS_cic_bms_pseudo_res
+x1 ibias_5uA vop net3 phi1 net4 phi2 von AVDD vcom AVSS DVDD DS_cic_bms_CCIA_IA
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA/DSL/NS_cic_bms_ccia_dsl_int.sym # of pins=11
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA/DSL/NS_cic_bms_ccia_dsl_int.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA/DSL/NS_cic_bms_ccia_dsl_int.sch
+.subckt NS_cic_bms_ccia_dsl_int AVSS vinn von vinp AVDD vop phi1 ibias_5uA phi2 EIS_on DVDD
+*.PININFO vinn:I vinp:I AVSS:I phi1:I phi2:I ibias_5uA:I von:O vop:O AVDD:I EIS_on:I DVDD:I
+x2 net1 net3 NS_cic_bms_inst_amp_pseudo_res
+x10 DVDD AVSS net5 net6 phi1 phi2 net7 net8 DS_cic_bms_afe_iadc_chopper
+x7 AVDD EIS_on vinn net3 AVSS rrao_cic_bms_afe_iadc_tg_switch
+x4 net6 net2 NS_cic_bms_inst_amp_dsl_fb_cap
+x5 vop net7 NS_cic_bms_inst_amp_dsl_cap
+x6 von net8 NS_cic_bms_inst_amp_dsl_cap
+x3 net5 net1 NS_cic_bms_inst_amp_dsl_fb_cap
+x1 net2 net4 NS_cic_bms_inst_amp_pseudo_res
+x8 AVDD EIS_on vinp net4 AVSS rrao_cic_bms_afe_iadc_tg_switch
+x9 AVDD net5 net6 net1 net2 ibias_5uA AVSS NS_CCIA_DSL_OTA
+.ends
+
+
+* expanding   symbol:  SG_B11/SG_B11_cic_bms_afe_inv_1x.sym # of pins=4
+** sym_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_inv_1x.sym
+** sch_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_inv_1x.sch
+.subckt SG_B11_cic_bms_afe_inv_1x VDD OUT IN VSS
+*.PININFO OUT:O VSS:B VDD:B IN:I
+M1 OUT IN VSS VSS nfet_05v0 L=0.70u W=1.4u nf=1
+M2 OUT IN VDD VDD pfet_05v0 L=0.70u W=5.6u nf=1
+.ends
+
+
+* expanding   symbol:  SG_B11/SG_B11_cic_bms_afe_nand.sym # of pins=5
+** sym_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_nand.sym
+** sch_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_nand.sch
+.subckt SG_B11_cic_bms_afe_nand VDD IN_B IN_A OUT VSS
+*.PININFO VDD:B IN_A:I IN_B:I OUT:O VSS:B
+M1 OUT IN_A net1 VSS nfet_05v0 L=0.70u W=1.4u nf=1
+M2 net1 IN_B VSS VSS nfet_05v0 L=0.70u W=1.4u nf=1
+M3 OUT IN_B VDD VDD pfet_05v0 L=0.70u W=5.6u nf=1
+M4 OUT IN_A VDD VDD pfet_05v0 L=0.70u W=5.6u nf=1
+.ends
+
+
+* expanding   symbol:  SG_B11/SG_B11_cic_bms_afe_delay_block_3n.sym # of pins=4
+** sym_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_delay_block_3n.sym
+** sch_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_delay_block_3n.sch
+.subckt SG_B11_cic_bms_afe_delay_block_3n VDD IN OUT VSS
+*.PININFO IN:I OUT:O VDD:B VSS:B
+x1 VDD net1 IN VSS SG_B11_cic_bms_afe_inv_1x
+x2 VDD net2 net1 VSS SG_B11_cic_bms_afe_inv_1x
+x3 VDD net3 net2 VSS SG_B11_cic_bms_afe_inv_1x
+x4 VDD OUT net3 VSS SG_B11_cic_bms_afe_inv_1x
+x5 VSS net1 SG_B11_cic_bms_afe_delay_3n_cap
+x6 VSS net2 SG_B11_cic_bms_afe_delay_3n_cap
+x7 VSS net3 SG_B11_cic_bms_afe_delay_3n_cap
+.ends
+
+
+* expanding   symbol:  SG_B11/SG_B11_cic_bms_afe_delay_block_5V.sym # of pins=4
+** sym_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_delay_block_5V.sym
+** sch_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_delay_block_5V.sch
+.subckt SG_B11_cic_bms_afe_delay_block_5V VDD OUT_Delay IN VSS
+*.PININFO VDD:I VSS:I OUT_Delay:O IN:I
+x8 net2 VSS SG_B11_cic_bms_afe_delay_cap
+x9 net3 VSS SG_B11_cic_bms_afe_delay_cap
+x10 net4 VSS SG_B11_cic_bms_afe_delay_cap
+x1 VDD net1 IN VSS SG_B11_cic_bms_afe_inv_1x
+x2 VDD net2 net1 VSS SG_B11_cic_bms_afe_inv_1x
+x3 VDD net3 net2 VSS SG_B11_cic_bms_afe_inv_1x
+x4 VDD net4 net3 VSS SG_B11_cic_bms_afe_inv_1x
+x5 VDD net5 net4 VSS SG_B11_cic_bms_afe_inv_1x
+x6 VDD OUT_Delay net5 VSS SG_B11_cic_bms_afe_inv_1x
+x11 net1 VSS SG_B11_cic_bms_afe_delay_cap
+.ends
+
+
+* expanding   symbol:  SG_B11/SG_B11_cic_bms_afe_inv_2x.sym # of pins=4
+** sym_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_inv_2x.sym
+** sch_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_inv_2x.sch
+.subckt SG_B11_cic_bms_afe_inv_2x VDD IN OUT VSS
+*.PININFO IN:I VDD:B VSS:B OUT:O
+M1 OUT IN VSS VSS nfet_05v0 L=0.70u W=2.8u nf=1
+M2 OUT IN VDD VDD pfet_05v0 L=0.70u W=11.2u nf=1
+.ends
+
+
+* expanding   symbol:  SG_B11/SG_B11_cic_bms_afe_inv_4x.sym # of pins=4
+** sym_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_inv_4x.sym
+** sch_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_inv_4x.sch
+.subckt SG_B11_cic_bms_afe_inv_4x VDD IN OUT VSS
+*.PININFO IN:I VDD:B VSS:B OUT:O
+M1 OUT IN VSS VSS nfet_05v0 L=0.70u W=5.6u nf=1
+M2 OUT IN VDD VDD pfet_05v0 L=0.70u W=22.4u nf=1
+.ends
+
+
+* expanding   symbol:  dsm/first int/sa_cic_bms_afe_iadc_first_int.sym # of pins=14
+** sym_path: /foss/designs/dsm/first int/sa_cic_bms_afe_iadc_first_int.sym
+** sch_path: /foss/designs/dsm/first int/sa_cic_bms_afe_iadc_first_int.sch
+.subckt sa_cic_bms_afe_iadc_first_int I_5uA Vinp Vcm Vrefp Vrefn vop phi_samp von phi_int Dout Dout_b Vinn AVDD AVSS
+*.PININFO Vinp:I Vcm:I vop:O Vinn:I von:O Vrefp:I Vrefn:I phi_samp:I phi_int:I Dout:I Dout_b:I AVDD:I AVSS:I I_5uA:I
+x6 AVDD Dout phi_d phi_int AVSS sa_cic_bms_afe_iadc_first_int_and2
+x7 AVDD Dout_b phi_db phi_int AVSS sa_cic_bms_afe_iadc_first_int_and2
+x1 net3 net1 sa_cic_bms_afe_iadc_mimcap_1000fF
+x2 net4 net2 sa_cic_bms_afe_iadc_mimcap_1000fF
+x3 net6 vop sa_cic_bms_afe_iadc_mimcap_1600fF
+x4 net5 von sa_cic_bms_afe_iadc_mimcap_1600fF
+x10 AVSS phi_db net1 Vrefn rr_cic_bms_afe_iadc_vcm_switch
+x11 AVSS phi_d net2 Vrefn rr_cic_bms_afe_iadc_vcm_switch
+x12 AVSS phi_samp net3 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x13 AVSS phi_samp net4 Vcm rr_cic_bms_afe_iadc_vcm_switch
+x8 AVSS AVDD phi_d net1 Vrefp rr_cic_bms_afe_iadc_vref_switch
+x9 AVSS AVDD phi_db net2 Vrefp rr_cic_bms_afe_iadc_vref_switch
+x18 AVDD phi_int net3 net6 AVSS rr_cic_bms_afe_iadc_tg_switch
+x19 AVDD phi_int net4 net5 AVSS rr_cic_bms_afe_iadc_tg_switch
+x14 phi_samp AVDD AVSS net1 Vinp sa_cic_bms_afe_iadc_bstrp_switch
+x15 phi_samp AVDD AVSS net2 Vinn sa_cic_bms_afe_iadc_bstrp_switch
+x5 net6 I_5uA vop net5 von AVSS Vcm AVDD DS_cic_bms_afe_iadc_first_int_OTA
+.ends
+
+
+* expanding   symbol:  dsm/NS_int_2/NS_cic_bms_afe_iadc_2nd_int.sym # of pins=10
+** sym_path: /foss/designs/dsm/NS_int_2/NS_cic_bms_afe_iadc_2nd_int.sym
+** sch_path: /foss/designs/dsm/NS_int_2/NS_cic_bms_afe_iadc_2nd_int.sch
+.subckt NS_cic_bms_afe_iadc_2nd_int AVDD Vop AVSS Von Vinn_2 Vinp_2 ibiasp_5u_int2_ota Vcm phi_int phi_samp
+*.PININFO AVDD:I AVSS:I Vinn_2:I Vinp_2:I Vop:O Von:O ibiasp_5u_int2_ota:I Vcm:I phi_int:I phi_samp:I
+x1 ibiasp_5u_int2_ota Vop net2 AVSS Von net1 AVDD Vcm rrao_cic_bms_afe_iadc_ota_with_cmfb
+x7 AVDD phi_int net4 net1 AVSS rr_cic_bms_afe_iadc_tg_switch
+x9 AVDD phi_int net3 net2 AVSS rr_cic_bms_afe_iadc_tg_switch
+x2 Vop net1 sa_cic_bms_afe_iadc_mimcap_500fF_2nd
+x3 Von net2 sa_cic_bms_afe_iadc_mimcap_500fF_2nd
+x4 net4 net5 sa_cic_bms_afe_iadc_mimcap_200fF_2nd
+x5 net3 net6 sa_cic_bms_afe_iadc_mimcap_200fF_2nd
+M1 net5 phi_int Vcm AVSS nfet_05v0 L=0.60u W=4u nf=2
+M2 net6 phi_int Vcm AVSS nfet_05v0 L=0.60u W=4u nf=2
+M3 net4 phi_samp Vcm AVSS nfet_05v0 L=0.60u W=4u nf=2
+M4 net3 phi_samp Vcm AVSS nfet_05v0 L=0.60u W=4u nf=2
+x6 AVDD phi_samp Vinn_2 net5 AVSS rr_cic_bms_afe_iadc_tg_switch
+x8 AVDD phi_samp Vinp_2 net6 AVSS rr_cic_bms_afe_iadc_tg_switch
+.ends
+
+
+* expanding   symbol:  dsm/NS_3rd_int/NS_cic_bms_afe_iadc_3rd_int.sym # of pins=10
+** sym_path: /foss/designs/dsm/NS_3rd_int/NS_cic_bms_afe_iadc_3rd_int.sym
+** sch_path: /foss/designs/dsm/NS_3rd_int/NS_cic_bms_afe_iadc_3rd_int.sch
+.subckt NS_cic_bms_afe_iadc_3rd_int AVDD Vop_3 AVSS Von_3 Vinn_3 Vinp_3 ibiasp_5u_int2_ota Vcm phi_int phi_samp
+*.PININFO AVDD:I AVSS:I Vinn_3:I Vinp_3:I Vop_3:O Von_3:O ibiasp_5u_int2_ota:I Vcm:I phi_int:I phi_samp:I
+x1 ibiasp_5u_int2_ota Vop_3 net2 AVSS Von_3 net1 AVDD Vcm rrao_cic_bms_afe_iadc_ota_with_cmfb
+x7 AVDD phi_int net4 net1 AVSS rr_cic_bms_afe_iadc_tg_switch
+x9 AVDD phi_int net3 net2 AVSS rr_cic_bms_afe_iadc_tg_switch
+M1 net5 phi_int Vcm AVSS nfet_05v0 L=0.60u W=4u nf=2
+M2 net6 phi_int Vcm AVSS nfet_05v0 L=0.60u W=4u nf=2
+M3 net4 phi_samp Vcm AVSS nfet_05v0 L=0.60u W=4u nf=2
+M4 net3 phi_samp Vcm AVSS nfet_05v0 L=0.60u W=4u nf=2
+x6 AVDD phi_samp Vinn_3 net5 AVSS rr_cic_bms_afe_iadc_tg_switch
+x8 AVDD phi_samp Vinp_3 net6 AVSS rr_cic_bms_afe_iadc_tg_switch
+x10 Vop_3 net1 sa_cic_bms_afe_iadc_mimcap_1000fF_3rd
+x11 Von_3 net2 sa_cic_bms_afe_iadc_mimcap_1000fF_3rd
+x12 net5 net4 sa_cic_bms_afe_iadc_mimcap_200fF_3rd
+x13 net6 net3 sa_cic_bms_afe_iadc_mimcap_200fF_3rd
+.ends
+
+
+* expanding   symbol:  dsm/Adder/sa_cic_bms_afe_iadc_mimcap_900fF.sym # of pins=2
+** sym_path: /foss/designs/dsm/Adder/sa_cic_bms_afe_iadc_mimcap_900fF.sym
+** sch_path: /foss/designs/dsm/Adder/sa_cic_bms_afe_iadc_mimcap_900fF.sch
+.subckt sa_cic_bms_afe_iadc_mimcap_900fF Cneg Cpos
+*.PININFO Cpos:B Cneg:B
+XC1 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC2 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC3 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC4 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC5 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC6 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC7 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC8 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC9 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+.ends
+
+
+* expanding   symbol:  dsm/Adder/sa_cic_bms_afe_iadc_mimcap_750fF.sym # of pins=2
+** sym_path: /foss/designs/dsm/Adder/sa_cic_bms_afe_iadc_mimcap_750fF.sym
+** sch_path: /foss/designs/dsm/Adder/sa_cic_bms_afe_iadc_mimcap_750fF.sch
+.subckt sa_cic_bms_afe_iadc_mimcap_750fF Cneg Cpos
+*.PININFO Cpos:B Cneg:B
+XC1 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC2 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC3 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC4 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC5 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC6 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC7 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC8 Cpos Cneg cap_mim_2f0fF c_width=5e-6 c_length=5e-6
+.ends
+
+
+* expanding   symbol:  dsm/Adder/sa_cic_bms_afe_iadc_mimcap_500fF.sym # of pins=2
+** sym_path: /foss/designs/dsm/Adder/sa_cic_bms_afe_iadc_mimcap_500fF.sym
+** sch_path: /foss/designs/dsm/Adder/sa_cic_bms_afe_iadc_mimcap_500fF.sch
+.subckt sa_cic_bms_afe_iadc_mimcap_500fF Cneg Cpos
+*.PININFO Cpos:B Cneg:B
+XC1 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC2 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC3 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC4 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC5 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+.ends
+
+
+* expanding   symbol:  dsm/Adder/rr_cic_bms_afe_iadc_vcm_switch.sym # of pins=4
+** sym_path: /foss/designs/dsm/Adder/rr_cic_bms_afe_iadc_vcm_switch.sym
+** sch_path: /foss/designs/dsm/Adder/rr_cic_bms_afe_iadc_vcm_switch.sch
+.subckt rr_cic_bms_afe_iadc_vcm_switch AVSS Vctrl sw_out sw_in
+*.PININFO sw_in:I sw_out:O Vctrl:I AVSS:I
+M1 sw_in Vctrl sw_out AVSS nfet_05v0 L=0.60u W=4u nf=2
+.ends
+
+
+* expanding   symbol:  Design/rrao_cic_bms_afe_iadc_ota_with_cmfb.sym # of pins=8
+** sym_path: /foss/designs/Design/rrao_cic_bms_afe_iadc_ota_with_cmfb.sym
+** sch_path: /foss/designs/Design/rrao_cic_bms_afe_iadc_ota_with_cmfb.sch
+.subckt rrao_cic_bms_afe_iadc_ota_with_cmfb ibias_5u Voutp Vinp AVSS Voutn Vinn AVDD Vcm_ref
+*.PININFO Vinp:I Vinn:I ibias_5u:I AVDD:I AVSS:I Voutp:O Voutn:O Vcm_ref:I
+x2 Vinp AVDD Voutp Vinn AVSS Voutn Vcmfb vbias_n ibias_5u rrao_cic_bms_afe_iadc_second_int_ota
+x1 Vcmfb Vcm_ref AVDD Voutp vbias_n AVSS Voutn rrao_cic_bms_afe_ota2_cmfb_with_sf
+.ends
+
+
+* expanding   symbol:  dsm/Adder/sa_cic_bms_afe_iadc_mimcap_750fF_v2.sym # of pins=2
+** sym_path: /foss/designs/dsm/Adder/sa_cic_bms_afe_iadc_mimcap_750fF_v2.sym
+** sch_path: /foss/designs/dsm/Adder/sa_cic_bms_afe_iadc_mimcap_750fF_v2.sch
+.subckt sa_cic_bms_afe_iadc_mimcap_750fF_v2 Cneg Cpos
+*.PININFO Cpos:B Cneg:B
+XC1 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC2 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC3 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC4 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC5 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC6 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC7 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC8 Cpos Cneg cap_mim_2f0fF c_width=5e-6 c_length=5e-6
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Pavan/eis_designs/pkr_cic_bms_afe_eis_buffer.sym # of pins=6
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_cic_bms_afe_eis_buffer.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_cic_bms_afe_eis_buffer.sch
+.subckt pkr_cic_bms_afe_eis_buffer AVDD VINN VOUT VBN1 AVSS VINP
+*.PININFO VINP:I VOUT:O AVDD:B AVSS:B VBN1:I VINN:I
+M1 net2 VINP net1 AVSS nfet_05v0 L=4u W=1u nf=1 m=2
+M2 net2 net2 AVDD AVDD pfet_05v0 L=2u W=4u nf=1
+M3 VOUT VINN net1 AVSS nfet_05v0 L=4u W=1u nf=1 m=2
+M4 VOUT net2 AVDD AVDD pfet_05v0 L=2u W=4u nf=1
+M5 net1 VBN1 AVSS AVSS nfet_05v0 L=2u W=4u nf=1 m=2
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Pavan/eis_designs/rrao_cic_bms_afe_iadc_biasing_ckt.sym # of pins=4
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/rrao_cic_bms_afe_iadc_biasing_ckt.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/rrao_cic_bms_afe_iadc_biasing_ckt.sch
+.subckt rrao_cic_bms_afe_iadc_biasing_ckt AVDD AVSS ibias_5u vbias_n
+*.PININFO AVSS:I AVDD:I vbias_n:O ibias_5u:I
+M1 net1 ibias_5u AVSS AVSS nfet_05v0 L=2u W=4u nf=1
+M3 net1 net1 AVDD AVDD pfet_05v0 L=2u W=4u nf=1
+M4 vbias_n net1 AVDD AVDD pfet_05v0 L=2u W=4u nf=1
+M5 vbias_n vbias_n AVSS AVSS nfet_05v0 L=2u W=4u nf=1
+M2 ibias_5u ibias_5u AVSS AVSS nfet_05v0 L=2u W=4u nf=1
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_2c_DAC.sym # of pins=8
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_2c_DAC.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_2c_DAC.sch
+.subckt pkr_eis_2c_DAC D_in D_in_bar phase2 reset AVDD VC2 VREF AVSS
+*.PININFO D_in_bar:I AVDD:B VC2:O phase2:I D_in:I reset:I AVSS:B VREF:I
+x7 AVDD D_in VC1 VREF rrao_cic_bms_afe_iadc_vref_switch
+x2 AVSS VC1 pkr_eis_2c_DAC_cap
+x1 AVSS D_in_bar AVSS VC1 rr_cic_bms_afe_iadc_vcm_switch
+x4 AVSS reset AVSS VC2 rr_cic_bms_afe_iadc_vcm_switch
+x3 AVSS VC2 pkr_eis_2c_DAC_cap
+x5 AVDD phase2 VC1 VC2 AVSS rr_cic_bms_afe_iadc_tg_switch_EIS
+.ends
+
+
+* expanding   symbol:  Design/DS_cic_bms_pseudo_res.sym # of pins=2
+** sym_path: /foss/designs/Design/DS_cic_bms_pseudo_res.sym
+** sch_path: /foss/designs/Design/DS_cic_bms_pseudo_res.sch
+.subckt DS_cic_bms_pseudo_res minus plus
+*.PININFO plus:B minus:B
+M3 net1 plus plus net1 pfet_05v0 L=0.60u W=1u nf=1
+M1 minus minus net1 net1 pfet_05v0 L=0.60u W=1u nf=1
+.ends
+
+
+* expanding   symbol:  Design/DS_cic_bms_afe_iadc_chopper.sym # of pins=8
+** sym_path: /foss/designs/Design/DS_cic_bms_afe_iadc_chopper.sym
+** sch_path: /foss/designs/Design/DS_cic_bms_afe_iadc_chopper.sch
+.subckt DS_cic_bms_afe_iadc_chopper VDD VSS in+ in- PHI1 PHI2 out+ out-
+*.PININFO PHI1:I out-:O out+:O VDD:I VSS:I in-:I in+:I PHI2:I
+x1 VDD PHI1 in+ out+ VSS rrao_cic_bms_afe_iadc_tg_switch
+x2 VDD PHI2 in+ out- VSS rrao_cic_bms_afe_iadc_tg_switch
+x3 VDD PHI2 in- out+ VSS rrao_cic_bms_afe_iadc_tg_switch
+x4 VDD PHI1 in- out- VSS rrao_cic_bms_afe_iadc_tg_switch
+.ends
+
+
+* expanding   symbol:  Design/DS_cic_bms_CCIA_feedback_cap_60f.sym # of pins=2
+** sym_path: /foss/designs/Design/DS_cic_bms_CCIA_feedback_cap_60f.sym
+** sch_path: /foss/designs/Design/DS_cic_bms_CCIA_feedback_cap_60f.sch
+.subckt DS_cic_bms_CCIA_feedback_cap_60f plus minus
+*.PININFO plus:B minus:B
+XC1 minus plus cap_mim_2f0fF c_width=7e-6 c_length=5e-6
+.ends
+
+
+* expanding   symbol:  Design/DS_cic_bms_CCIA_feedback_cap_1_74p.sym # of pins=2
+** sym_path: /foss/designs/Design/DS_cic_bms_CCIA_feedback_cap_1_74p.sym
+** sch_path: /foss/designs/Design/DS_cic_bms_CCIA_feedback_cap_1_74p.sch
+.subckt DS_cic_bms_CCIA_feedback_cap_1_74p plus minus
+*.PININFO plus:B minus:B
+XC1 minus plus cap_mim_2f0fF c_width=57.8e-6 c_length=20e-6
+.ends
+
+
+* expanding   symbol:  Design/DS_cic_bms_CCIA_input_cap_1_8p.sym # of pins=2
+** sym_path: /foss/designs/Design/DS_cic_bms_CCIA_input_cap_1_8p.sym
+** sch_path: /foss/designs/Design/DS_cic_bms_CCIA_input_cap_1_8p.sch
+.subckt DS_cic_bms_CCIA_input_cap_1_8p plus minus
+*.PININFO plus:B minus:B
+XC1 minus plus cap_mim_2f0fF c_width=26.18e-6 c_length=45e-6
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA/IA/DS_cic_bms_CCIA_IA.sym # of pins=11
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/DS_cic_bms_CCIA_IA.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/DS_cic_bms_CCIA_IA.sch
+.subckt DS_cic_bms_CCIA_IA i_5uA vop vinn phi1 vinp phi2 von AVDD vcom AVSS DVDD
+*.PININFO i_5uA:I AVDD:I AVSS:I vinn:I vinp:I vcom:I phi1:I phi2:I vop:O von:O DVDD:I
+x1 DVDD AVSS net1 net2 phi1 phi2 net4 net3 DS_cic_bms_afe_iadc_chopper
+x2 net8 vcom AVDD vsense net7 AVSS vbias DS_cic_bms_CCIA_IA_CMFB
+x3 von net7 vop AVSS DS_cic_bms_CCIA_IA_CMFB_res_divider
+x4 i_5uA AVSS AVDD vbias DS_cic_bms_CCIA_IA_biasing_ckt
+x5 net2 AVDD vinp vinn AVSS net1 vbias vsense DS_cic_bms_CCIA_IA_gm1
+x6 vop AVDD net3 net4 AVSS von vbias DS_cic_bms_CCIA_IA_gm2
+x7 net4 net5 DS_cic_bms_CCIA_IA_miller_cap
+x8 net5 vop AVSS DS_cic_bms_CCIA_IA_nulling_resistor
+x9 net3 net6 DS_cic_bms_CCIA_IA_miller_cap
+x10 net6 von AVSS DS_cic_bms_CCIA_IA_nulling_resistor
+.ends
+
+
+* expanding   symbol:  Design/NS_cic_bms_inst_amp_pseudo_res.sym # of pins=2
+** sym_path: /foss/designs/Design/NS_cic_bms_inst_amp_pseudo_res.sym
+** sch_path: /foss/designs/Design/NS_cic_bms_inst_amp_pseudo_res.sch
+.subckt NS_cic_bms_inst_amp_pseudo_res - +
+*.PININFO -:O +:I
+M1 net1 - - + pfet_05v0 L=2u W=6u nf=1 m=3
+M2 net1 + + + pfet_05v0 L=2u W=6u nf=1 m=3
+.ends
+
+
+* expanding   symbol:  Design/NS_cic_bms_inst_amp_dsl_fb_cap.sym # of pins=2
+** sym_path: /foss/designs/Design/NS_cic_bms_inst_amp_dsl_fb_cap.sym
+** sch_path: /foss/designs/Design/NS_cic_bms_inst_amp_dsl_fb_cap.sch
+.subckt NS_cic_bms_inst_amp_dsl_fb_cap - +
+*.PININFO -:O +:I
+XC3 - + cap_mim_2f0fF c_width=32e-6 c_length=34.03e-6
+.ends
+
+
+* expanding   symbol:  Design/NS_cic_bms_inst_amp_dsl_cap.sym # of pins=2
+** sym_path: /foss/designs/Design/NS_cic_bms_inst_amp_dsl_cap.sym
+** sch_path: /foss/designs/Design/NS_cic_bms_inst_amp_dsl_cap.sch
+.subckt NS_cic_bms_inst_amp_dsl_cap - +
+*.PININFO -:O +:I
+XC3 - + cap_mim_2f0fF c_width=32e-6 c_length=63.28e-6
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA/DSL/NS_CCIA_DSL_OTA.sym # of pins=7
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA/DSL/NS_CCIA_DSL_OTA.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA/DSL/NS_CCIA_DSL_OTA.sch
+.subckt NS_CCIA_DSL_OTA AVDD vop von vinn vinp ibias AVSS
+*.PININFO vop:O von:O vinp:I vinn:I AVSS:I ibias:I AVDD:I
+M3 von vinp net1 AVSS nfet_05v0 L=1.5u W=6u nf=1 m=6
+M4 vop vinn net1 AVSS nfet_05v0 L=1.5u W=6u nf=1 m=6
+M7 net1 vbias_n AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=16
+M1 AVSS AVSS AVSS AVSS nfet_05v0 L=1.5u W=6u nf=1 m=4
+M2 ibias ibias AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=2
+M5 net2 ibias AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=2
+M10 vbias_n vbias_n AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=2
+M15 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=8
+M8 net2 net2 AVDD AVDD pfet_05v0 L=2u W=2u nf=1 m=2
+M9 vbias_n net2 AVDD AVDD pfet_05v0 L=2u W=2u nf=1 m=2
+M6 AVDD AVDD AVDD AVDD pfet_05v0 L=2u W=2u nf=1 m=4
+M11 vop Vsense AVDD AVDD pfet_05v0 L=1.5u W=6u nf=1 m=2
+M12 von Vsense AVDD AVDD pfet_05v0 L=1.5u W=6u nf=1 m=2
+M13 AVDD AVDD AVDD AVDD pfet_05v0 L=1.5u W=6u nf=1 m=4
+XR5 net3 Vsense AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=20e-6
+XR2 von net4 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=50e-6
+XR3 net4 net3 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=50e-6
+XR6 Vsense net5 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=20e-6
+XR7 net5 net6 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=50e-6
+XR8 net6 vop AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=50e-6
+.ends
+
+
+* expanding   symbol:  SG_B11/SG_B11_cic_bms_afe_delay_3n_cap.sym # of pins=2
+** sym_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_delay_3n_cap.sym
+** sch_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_delay_3n_cap.sch
+.subckt SG_B11_cic_bms_afe_delay_3n_cap + -
+*.PININFO +:I -:O
+XC1 - + cap_mim_2f0fF c_width=8e-6 c_length=5.95e-6
+.ends
+
+
+* expanding   symbol:  SG_B11/SG_B11_cic_bms_afe_delay_cap.sym # of pins=2
+** sym_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_delay_cap.sym
+** sch_path: /foss/designs/SG_B11/SG_B11_cic_bms_afe_delay_cap.sch
+.subckt SG_B11_cic_bms_afe_delay_cap + -
+*.PININFO +:I -:O
+XC1 + - cap_mim_2f0fF c_width=8e-6 c_length=21.125e-6
+.ends
+
+
+* expanding   symbol:  dsm/first int/sa_cic_bms_afe_iadc_first_int_and2.sym # of pins=5
+** sym_path: /foss/designs/dsm/first int/sa_cic_bms_afe_iadc_first_int_and2.sym
+** sch_path: /foss/designs/dsm/first int/sa_cic_bms_afe_iadc_first_int_and2.sch
+.subckt sa_cic_bms_afe_iadc_first_int_and2 AVDD VA VY VB AVSS
+*.PININFO VA:I VB:I AVDD:I AVSS:I VY:O
+M1 net1 VB AVSS AVSS nfet_05v0 L=0.6u W=4u nf=2
+M3 net2 VA AVDD AVDD pfet_05v0 L=0.6u W=6u nf=3
+M2 net2 VA net1 AVSS nfet_05v0 L=0.6u W=4u nf=2
+M4 net2 VB AVDD AVDD pfet_05v0 L=0.6u W=6u nf=3
+M5 VY net2 AVSS AVSS nfet_05v0 L=0.6u W=4u nf=2
+M6 VY net2 AVDD AVDD pfet_05v0 L=0.6u W=5u nf=2 m=2
+.ends
+
+
+* expanding   symbol:  dsm/first int/sa_cic_bms_afe_iadc_mimcap_1000fF.sym # of pins=2
+** sym_path: /foss/designs/dsm/first int/sa_cic_bms_afe_iadc_mimcap_1000fF.sym
+** sch_path: /foss/designs/dsm/first int/sa_cic_bms_afe_iadc_mimcap_1000fF.sch
+.subckt sa_cic_bms_afe_iadc_mimcap_1000fF Cneg Cpos
+*.PININFO Cpos:B Cneg:B
+XC1 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC2 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC3 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC4 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC5 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC6 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC7 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC8 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC9 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC10 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+.ends
+
+
+* expanding   symbol:  dsm/first int/sa_cic_bms_afe_iadc_mimcap_1600fF.sym # of pins=2
+** sym_path: /foss/designs/dsm/first int/sa_cic_bms_afe_iadc_mimcap_1600fF.sym
+** sch_path: /foss/designs/dsm/first int/sa_cic_bms_afe_iadc_mimcap_1600fF.sch
+.subckt sa_cic_bms_afe_iadc_mimcap_1600fF Cneg Cpos
+*.PININFO Cpos:B Cneg:B
+XC1 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC2 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC3 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC4 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC5 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC6 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC7 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC8 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC9 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC10 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC11 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC12 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC13 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC14 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC15 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC16 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+.ends
+
+
+* expanding   symbol:  dsm/first int/rr_cic_bms_afe_iadc_vref_switch.sym # of pins=5
+** sym_path: /foss/designs/dsm/first int/rr_cic_bms_afe_iadc_vref_switch.sym
+** sch_path: /foss/designs/dsm/first int/rr_cic_bms_afe_iadc_vref_switch.sch
+.subckt rr_cic_bms_afe_iadc_vref_switch AVSS AVDD Vctrl sw_out sw_in
+*.PININFO sw_in:I sw_out:O Vctrl:I AVSS:I AVDD:I
+M1 sw_out Vctrl_b sw_in AVDD pfet_05v0 L=0.50u W=6u nf=3
+M2 Vctrl_b Vctrl AVDD AVDD pfet_05v0 L=0.60u W=4u nf=2
+M3 Vctrl_b Vctrl AVSS AVSS nfet_05v0 L=0.60u W=2u nf=1
+.ends
+
+
+* expanding   symbol:  dsm/first int/sa_cic_bms_afe_iadc_bstrp_switch.sym # of pins=5
+** sym_path: /foss/designs/dsm/first int/sa_cic_bms_afe_iadc_bstrp_switch.sym
+** sch_path: /foss/designs/dsm/first int/sa_cic_bms_afe_iadc_bstrp_switch.sch
+.subckt sa_cic_bms_afe_iadc_bstrp_switch Vctrl AVDD AVSS sw_out sw_in
+*.PININFO AVDD:I AVSS:I Vctrl:I sw_in:I sw_out:O
+M8 sw_out VS3 sw_in AVSS nfet_06v0 L=0.70u W=1u nf=1
+M1 sw_in VS3 VS2 AVSS nfet_06v0 L=0.70u W=1u nf=1
+M2 VS2 Vctrl_b AVSS AVSS nfet_06v0 L=0.70u W=1u nf=1
+M3 VS3 AVDD net1 AVSS nfet_06v0 L=0.70u W=1u nf=1
+M4 net1 Vctrl_b AVSS AVSS nfet_06v0 L=0.70u W=1u nf=1
+M5 VS1 VS3 AVDD AVDD pfet_06v0 L=0.7u W=2u nf=1
+M6 VS3 Vctrl_b VS1 AVDD pfet_06v0 L=0.7u W=2u nf=1
+x1 VS2 VS1 sa_cic_bms_afe_iadc_mimcap_2200fF
+M10 Vctrl_b Vctrl AVDD AVDD pfet_06v0 L=0.7u W=4u nf=2
+M11 Vctrl_b Vctrl AVSS AVSS nfet_06v0 L=0.70u W=2u nf=2
+.ends
+
+
+* expanding   symbol:  dsm/first int/DS_cic_bms_afe_iadc_first_int_OTA.sym # of pins=8
+** sym_path: /foss/designs/dsm/first int/DS_cic_bms_afe_iadc_first_int_OTA.sym
+** sch_path: /foss/designs/dsm/first int/DS_cic_bms_afe_iadc_first_int_OTA.sch
+.subckt DS_cic_bms_afe_iadc_first_int_OTA vinn i_5uA vop vinp von AVSS vcom AVDD
+*.PININFO i_5uA:I AVDD:I AVSS:I vinn:I vinp:I vcom:I vop:O von:O
+x1 net2 AVDD vinp vinn AVSS net1 vsense vbias DS_cic_bms_afe_iadc_first_int_OTA_gm1
+x2 net2 AVDD vop net1 AVSS von vbias DS_cic_bms_afe_iadc_first_int_OTA_gm2
+x4 net1 net3 DS_cic_bms_afe_iadc_first_int_OTA_miller_cap
+x6 net3 vop AVSS DS_cic_bms_afe_iadc_first_int_OTA_nulling_resistor
+x7 i_5uA AVSS AVDD vbias DS_cic_bms_afe_iadc_first_int_OTA_bias_ckt
+x8 AVDD AVSS vcom net5 vbias net6 vsense DS_cic_bms_afe_iadc_first_int_OTA_CMFB
+x9 von net5 vop AVSS DS_cic_bms_afe_iadc_first_int_OTA_CMFB_resistor_divider
+x3 net2 net4 DS_cic_bms_afe_iadc_first_int_OTA_miller_cap
+x5 net4 von AVSS DS_cic_bms_afe_iadc_first_int_OTA_nulling_resistor
+.ends
+
+
+* expanding   symbol:  dsm/NS_int_2/sa_cic_bms_afe_iadc_mimcap_500fF_2nd.sym # of pins=2
+** sym_path: /foss/designs/dsm/NS_int_2/sa_cic_bms_afe_iadc_mimcap_500fF_2nd.sym
+** sch_path: /foss/designs/dsm/NS_int_2/sa_cic_bms_afe_iadc_mimcap_500fF_2nd.sch
+.subckt sa_cic_bms_afe_iadc_mimcap_500fF_2nd Cneg Cpos
+*.PININFO Cpos:B Cneg:B
+XC1 Cpos Cneg cap_mim_2f0fF c_width=8e-6 c_length=5.865e-6
+XC2 Cpos Cneg cap_mim_2f0fF c_width=8e-6 c_length=5.865e-6
+XC3 Cpos Cneg cap_mim_2f0fF c_width=8e-6 c_length=5.865e-6
+XC4 Cpos Cneg cap_mim_2f0fF c_width=8e-6 c_length=5.865e-6
+XC5 Cpos Cneg cap_mim_2f0fF c_width=8e-6 c_length=5.865e-6
+.ends
+
+
+* expanding   symbol:  dsm/NS_int_2/sa_cic_bms_afe_iadc_mimcap_200fF_2nd.sym # of pins=2
+** sym_path: /foss/designs/dsm/NS_int_2/sa_cic_bms_afe_iadc_mimcap_200fF_2nd.sym
+** sch_path: /foss/designs/dsm/NS_int_2/sa_cic_bms_afe_iadc_mimcap_200fF_2nd.sch
+.subckt sa_cic_bms_afe_iadc_mimcap_200fF_2nd Cneg Cpos
+*.PININFO Cpos:B Cneg:B
+XC1 Cpos Cneg cap_mim_2f0fF c_width=8e-6 c_length=5.865e-6
+XC2 Cpos Cneg cap_mim_2f0fF c_width=8e-6 c_length=5.865e-6
+.ends
+
+
+* expanding   symbol:  dsm/NS_3rd_int/sa_cic_bms_afe_iadc_mimcap_1000fF_3rd.sym # of pins=2
+** sym_path: /foss/designs/dsm/NS_3rd_int/sa_cic_bms_afe_iadc_mimcap_1000fF_3rd.sym
+** sch_path: /foss/designs/dsm/NS_3rd_int/sa_cic_bms_afe_iadc_mimcap_1000fF_3rd.sch
+.subckt sa_cic_bms_afe_iadc_mimcap_1000fF_3rd Cneg Cpos
+*.PININFO Cpos:B Cneg:B
+XC1 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC2 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC3 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC4 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC5 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC6 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC7 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC8 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC9 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC10 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+.ends
+
+
+* expanding   symbol:  dsm/NS_3rd_int/sa_cic_bms_afe_iadc_mimcap_200fF_3rd.sym # of pins=2
+** sym_path: /foss/designs/dsm/NS_3rd_int/sa_cic_bms_afe_iadc_mimcap_200fF_3rd.sym
+** sch_path: /foss/designs/dsm/NS_3rd_int/sa_cic_bms_afe_iadc_mimcap_200fF_3rd.sch
+.subckt sa_cic_bms_afe_iadc_mimcap_200fF_3rd Cneg Cpos
+*.PININFO Cpos:B Cneg:B
+XC1 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+XC2 Cpos Cneg cap_mim_2f0fF c_width=9.385e-6 c_length=5e-6
+.ends
+
+
+* expanding   symbol:  Design/rrao_cic_bms_afe_iadc_second_int_ota.sym # of pins=9
+** sym_path: /foss/designs/Design/rrao_cic_bms_afe_iadc_second_int_ota.sym
+** sch_path: /foss/designs/Design/rrao_cic_bms_afe_iadc_second_int_ota.sch
+.subckt rrao_cic_bms_afe_iadc_second_int_ota Vinp AVDD Voutp Vinn AVSS Voutn Vcmfb vbias_n ibias_5u
+*.PININFO Vinp:I Voutn:O Voutp:O Vinn:I ibias_5u:I AVDD:I AVSS:I Vcmfb:I vbias_n:O
+M3 Voutn Vinp net1 AVSS nfet_05v0 L=2u W=4u nf=1 m=10
+M4 Voutp Vinn net1 AVSS nfet_05v0 L=2u W=4u nf=1 m=10
+M5 Voutn Vcmfb AVDD AVDD pfet_05v0 L=2u W=4u nf=1 m=8
+M6 Voutp Vcmfb AVDD AVDD pfet_05v0 L=2u W=4u nf=1 m=8
+M7 net1 vbias_n AVSS AVSS nfet_05v0 L=2u W=4u nf=1
+x1 AVDD AVSS ibias_5u vbias_n rrao_cic_bms_afe_iadc_biasing_ckt
+M1 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=4u nf=1 m=8
+M2 AVDD AVDD AVDD AVDD pfet_05v0 L=2u W=4u nf=1 m=6
+.ends
+
+
+* expanding   symbol:  Design/rrao_cic_bms_afe_ota2_cmfb_with_sf.sym # of pins=7
+** sym_path: /foss/designs/Design/rrao_cic_bms_afe_ota2_cmfb_with_sf.sym
+** sch_path: /foss/designs/Design/rrao_cic_bms_afe_ota2_cmfb_with_sf.sch
+.subckt rrao_cic_bms_afe_ota2_cmfb_with_sf Vcmfb Vcm_ref AVDD Voutp vbias_n AVSS Voutn
+*.PININFO Vcm_ref:I Voutp:I Voutn:I AVDD:I AVSS:I vbias_n:I Vcmfb:O
+x1 AVDD vbias_n AVSS Vcmfb Vcm_ref Vsense rrao_cic_bms_afe_iadc_second_int_ota_cmfb
+x2 Voutn AVDD Vsense AVSS vbias_n Voutp rrao_cic_bms_afe_ota2_source_follower
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Raghoothama/rrao_cic_bms_afe_iadc_vref_switch.sym # of pins=4
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Raghoothama/rrao_cic_bms_afe_iadc_vref_switch.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Raghoothama/rrao_cic_bms_afe_iadc_vref_switch.sch
+.subckt rrao_cic_bms_afe_iadc_vref_switch AVDD Vctrl sw_out sw_in
+*.PININFO sw_in:I sw_out:O Vctrl:I AVDD:I
+M1 sw_out Vctrl sw_in AVDD pfet_05v0 L=0.50u W=6u nf=3
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_2c_DAC_cap.sym # of pins=2
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_2c_DAC_cap.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Pavan/eis_designs/pkr_eis_2c_DAC_cap.sch
+.subckt pkr_eis_2c_DAC_cap plus minus
+*.PININFO plus:I minus:I
+XC1 plus minus cap_mim_2f0fF c_width=11.1e-6 c_length=11.1e-6
+XC2 plus minus cap_mim_2f0fF c_width=11.1e-6 c_length=11.1e-6
+XC3 plus minus cap_mim_2f0fF c_width=11.1e-6 c_length=11.1e-6
+XC4 plus minus cap_mim_2f0fF c_width=11.1e-6 c_length=11.1e-6
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA/IA/CMFB/DS_cic_bms_CCIA_IA_CMFB.sym # of pins=7
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/CMFB/DS_cic_bms_CCIA_IA_CMFB.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/CMFB/DS_cic_bms_CCIA_IA_CMFB.sch
+.subckt DS_cic_bms_CCIA_IA_CMFB vop vinn AVDD von vinp AVSS vbias
+*.PININFO AVDD:I AVSS:I vinn:I vinp:I vbias:I vop:O von:O
+M10 vop vinn a AVSS nfet_05v0 L=1u W=2u nf=1 m=4
+M11 von vinp a AVSS nfet_05v0 L=1u W=2u nf=1 m=4
+M1 von von AVDD AVDD pfet_05v0 L=1u W=2u nf=1 m=4
+M2 vop vop AVDD AVDD pfet_05v0 L=1u W=2u nf=1 m=4
+M3 a vbias AVSS AVSS nfet_05v0 L=2u W=2u nf=1 m=8
+M4 AVSS AVSS a AVSS nfet_05v0 L=1u W=2u nf=1 m=4
+M5 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=2u nf=1 m=4
+M6 AVDD AVDD AVDD AVDD pfet_05v0 L=1u W=2u nf=1 m=4
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA/IA/CMFB/DS_cic_bms_CCIA_IA_CMFB_res_divider.sym # of pins=4
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/CMFB/DS_cic_bms_CCIA_IA_CMFB_res_divider.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/CMFB/DS_cic_bms_CCIA_IA_CMFB_res_divider.sch
+.subckt DS_cic_bms_CCIA_IA_CMFB_res_divider vinn vsense vinp AVSS
+*.PININFO vinp:I vinn:I vsense:B AVSS:I
+XR5 vinn net1 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=15e-6
+XR7 net2 vinp AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=15e-6
+XR11 net1 vsense AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=15e-6
+XR12 vsense net2 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=15e-6
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA/IA/biasing ckt/DS_cic_bms_CCIA_IA_biasing_ckt.sym # of pins=4
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/biasing ckt/DS_cic_bms_CCIA_IA_biasing_ckt.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/biasing ckt/DS_cic_bms_CCIA_IA_biasing_ckt.sch
+.subckt DS_cic_bms_CCIA_IA_biasing_ckt i_5uA AVSS AVDD vbias
+*.PININFO vbias:B AVSS:I AVDD:I i_5uA:I
+M15 i_5uA i_5uA AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=2
+M16 net1 i_5uA AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=2
+M17 net1 net1 AVDD AVDD pfet_05v0 L=2u W=2u nf=1 m=2
+M18 vbias net1 AVDD AVDD pfet_05v0 L=2u W=2u nf=1 m=2
+M19 vbias vbias AVSS AVSS nfet_05v0 L=2u W=2u nf=1 m=2
+M1 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=4
+M2 AVDD AVDD AVDD AVDD pfet_05v0 L=2u W=2u nf=1 m=4
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA/IA/gm1/DS_cic_bms_CCIA_IA_gm1.sym # of pins=8
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/gm1/DS_cic_bms_CCIA_IA_gm1.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/gm1/DS_cic_bms_CCIA_IA_gm1.sch
+.subckt DS_cic_bms_CCIA_IA_gm1 vop AVDD vinp vinn AVSS von vbias vsense
+*.PININFO vinp:I vinn:I von:O vop:O AVDD:I AVSS:I vsense:I vbias:I
+M1 vop vinn a AVSS nfet_05v0 L=2u W=2.5u nf=1 m=8
+M2 von vinp a AVSS nfet_05v0 L=2u W=2.5u nf=1 m=8
+M3 vop vsense AVDD AVDD pfet_05v0 L=2u W=2.5u nf=1 m=4
+M4 von vsense AVDD AVDD pfet_05v0 L=2u W=2.5u nf=1 m=4
+M5 a vbias AVSS AVSS nfet_05v0 L=2u W=2u nf=1 m=4
+M6 AVSS AVSS a AVSS nfet_05v0 L=2u W=2.5u nf=1 m=8
+M7 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=2u nf=1 m=4
+M8 AVDD AVDD AVDD AVDD pfet_05v0 L=2u W=2.5u nf=1 m=4
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA/IA/gm2/DS_cic_bms_CCIA_IA_gm2.sym # of pins=7
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/gm2/DS_cic_bms_CCIA_IA_gm2.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/gm2/DS_cic_bms_CCIA_IA_gm2.sch
+.subckt DS_cic_bms_CCIA_IA_gm2 vop AVDD vinp vinn AVSS von vbias
+*.PININFO vinp:I vinn:I von:O vop:O AVDD:I AVSS:I vbias:I
+M1 von vinp AVDD AVDD pfet_05v0 L=1u W=4u nf=1 m=8
+M2 vop vinn AVDD AVDD pfet_05v0 L=1u W=4u nf=1 m=8
+M3 von vbias AVSS AVSS nfet_05v0 L=2u W=2u nf=1 m=12
+M4 vop vbias AVSS AVSS nfet_05v0 L=2u W=2u nf=1 m=12
+M5 AVDD AVDD AVDD AVDD pfet_05v0 L=1u W=4u nf=1 m=4
+M6 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=2u nf=1 m=4
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA/IA/gm2/DS_cic_bms_CCIA_IA_miller_cap.sym # of pins=2
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/gm2/DS_cic_bms_CCIA_IA_miller_cap.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/gm2/DS_cic_bms_CCIA_IA_miller_cap.sch
+.subckt DS_cic_bms_CCIA_IA_miller_cap plus minus
+*.PININFO minus:B plus:B
+XC1 plus minus cap_mim_2f0fF c_width=16.5e-6 c_length=21e-6
+.ends
+
+
+* expanding   symbol:  Chipalooza/DESIGN/CCIA/IA/gm2/DS_cic_bms_CCIA_IA_nulling_resistor.sym # of pins=3
+** sym_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/gm2/DS_cic_bms_CCIA_IA_nulling_resistor.sym
+** sch_path: /foss/designs/Chipalooza/DESIGN/CCIA/IA/gm2/DS_cic_bms_CCIA_IA_nulling_resistor.sch
+.subckt DS_cic_bms_CCIA_IA_nulling_resistor plus minus AVSS
+*.PININFO plus:B minus:B AVSS:I
+XR1 plus minus AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=4e-6
+.ends
+
+
+* expanding   symbol:  dsm/dsm/sa_cic_bms_afe_iadc_mimcap_2200fF.sym # of pins=2
+** sym_path: /foss/designs/dsm/dsm/sa_cic_bms_afe_iadc_mimcap_2200fF.sym
+** sch_path: /foss/designs/dsm/dsm/sa_cic_bms_afe_iadc_mimcap_2200fF.sch
+.subckt sa_cic_bms_afe_iadc_mimcap_2200fF Cneg Cpos
+*.PININFO Cpos:B Cneg:B
+XC1 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC2 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC3 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC4 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC5 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC6 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC7 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC8 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC9 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+XC10 Cpos Cneg cap_mim_2f0fF c_width=6.85e-6 c_length=6.85e-6
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_gm1.sym # of pins=8
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_gm1.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_gm1.sch
+.subckt DS_cic_bms_afe_iadc_first_int_OTA_gm1 vop AVDD vinp vinn AVSS von vsense vbias
+*.PININFO vinp:I vinn:I von:O vop:O AVDD:I AVSS:I vsense:I vbias:I
+M1 vop vinn net1 AVSS nfet_05v0 L=1u W=4u nf=1 m=4
+M2 von vinp net1 AVSS nfet_05v0 L=1u W=4u nf=1 m=4
+M3 vop vsense AVDD AVDD pfet_05v0 L=1.2u W=4u nf=1 m=4
+M4 von vsense AVDD AVDD pfet_05v0 L=1.2u W=4u nf=1 m=4
+M5 net1 vbias AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=8
+M11 AVSS AVSS AVSS AVSS nfet_05v0 L=1u W=4u nf=1 m=4
+M12 AVDD AVDD AVDD AVDD pfet_05v0 L=1.2u W=4u nf=1 m=4
+M13 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=4
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_gm2.sym # of pins=7
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_gm2.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_gm2.sch
+.subckt DS_cic_bms_afe_iadc_first_int_OTA_gm2 vinp AVDD vop vinn AVSS von vbias
+*.PININFO vinp:I vinn:I von:O vop:O AVDD:I AVSS:I vbias:I
+M1 von vinp AVDD AVDD pfet_05v0 L=0.6u W=4u nf=1 m=6
+M7 von vbias AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=10
+M8 vop vinn AVDD AVDD pfet_05v0 L=0.6u W=4u nf=1 m=6
+M9 vop vbias AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=10
+M2 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=4
+M3 AVDD AVDD AVDD AVDD pfet_05v0 L=0.6u W=4u nf=1 m=4
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_miller_cap.sym # of pins=2
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_miller_cap.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_miller_cap.sch
+.subckt DS_cic_bms_afe_iadc_first_int_OTA_miller_cap plus minus
+*.PININFO plus:B minus:B
+XC3 minus plus cap_mim_2f0fF c_width=11.68e-6 c_length=24e-6
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_nulling_resistor.sym # of
+*+ pins=3
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_nulling_resistor.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_nulling_resistor.sch
+.subckt DS_cic_bms_afe_iadc_first_int_OTA_nulling_resistor plus minus AVSS
+*.PININFO plus:I minus:I AVSS:I
+XR2 plus net1 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=2.75e-6
+XR3 net1 minus AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=2.75e-6
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_bias_ckt.sym # of pins=4
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_bias_ckt.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_bias_ckt.sch
+.subckt DS_cic_bms_afe_iadc_first_int_OTA_bias_ckt i_5uA AVSS AVDD vbias
+*.PININFO vbias:O AVSS:I AVDD:I i_5uA:I
+M10 i_5uA i_5uA AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=2
+M1 net1 i_5uA AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=4
+M2 net1 net1 AVDD AVDD pfet_05v0 L=2u W=2u nf=1 m=2
+M3 vbias net1 AVDD AVDD pfet_05v0 L=2u W=2u nf=1 m=2
+M4 vbias vbias AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=2
+M5 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=4
+M6 AVDD AVDD AVDD AVDD pfet_05v0 L=2u W=2u nf=1 m=4
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_CMFB.sym # of pins=7
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_CMFB.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_CMFB.sch
+.subckt DS_cic_bms_afe_iadc_first_int_OTA_CMFB AVDD AVSS vinn vinp vbias vop von
+*.PININFO AVDD:I AVSS:I vinn:I vinp:I vbias:I vop:O von:O
+M18 vop vinn net1 AVSS nfet_05v0 L=1u W=4.5u nf=1 m=8
+M19 von vinp net1 AVSS nfet_05v0 L=1u W=4.5u nf=1 m=8
+M20 von von AVDD AVDD pfet_05v0 L=1.6u W=0.8u nf=1
+M21 vop vop AVDD AVDD pfet_05v0 L=1.6u W=0.8u nf=1
+M22 net1 vbias AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=2
+M6 AVDD AVDD AVDD AVDD pfet_05v0 L=1.6u W=0.8u nf=1 m=2
+M7 AVSS AVSS AVSS AVSS nfet_05v0 L=1u W=4.5u nf=1 m=8
+M8 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=1u nf=1 m=4
+.ends
+
+
+* expanding   symbol:  DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_CMFB_resistor_divider.sym
+*+ # of pins=4
+** sym_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_CMFB_resistor_divider.sym
+** sch_path: /foss/designs/DESIGN FILES OF ALL/Darshan Shet/first int ota/DS_cic_bms_afe_iadc_first_int_OTA_CMFB_resistor_divider.sch
+.subckt DS_cic_bms_afe_iadc_first_int_OTA_CMFB_resistor_divider vinn vsense vinp AVSS
+*.PININFO vinp:I vinn:I vsense:B AVSS:I
+XR1 vinn vsense AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=35e-6
+XR3 vsense vinp AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=35e-6
+.ends
+
+
+* expanding   symbol:  Design/rrao_cic_bms_afe_iadc_second_int_ota_cmfb.sym # of pins=6
+** sym_path: /foss/designs/Design/rrao_cic_bms_afe_iadc_second_int_ota_cmfb.sym
+** sch_path: /foss/designs/Design/rrao_cic_bms_afe_iadc_second_int_ota_cmfb.sch
+.subckt rrao_cic_bms_afe_iadc_second_int_ota_cmfb AVDD vbias_n AVSS Vcmfb Vcm_ref Vsense
+*.PININFO Vcm_ref:I Vcmfb:O AVSS:I vbias_n:I AVDD:I Vsense:I
+M2 Vcmfb Vcm_ref net2 AVSS nfet_05v0 L=2.4u W=2.4u nf=1 m=4
+M3 net1 Vsense net2 AVSS nfet_05v0 L=2.4u W=2.4u nf=1 m=4
+M4 Vcmfb Vcmfb AVDD AVDD pfet_05v0 L=2.4u W=8.02u nf=4 m=10
+M5 net1 net1 AVDD AVDD pfet_05v0 L=2.4u W=8.02u nf=4 m=10
+M6 net2 vbias_n AVSS AVSS nfet_05v0 L=2u W=4u nf=1
+M1 AVDD AVDD AVDD AVDD pfet_05v0 L=2.4u W=2.005u nf=4 m=10
+M7 AVSS AVSS AVSS AVSS nfet_05v0 L=2u W=4u nf=1 m=2
+M8 AVSS AVSS AVSS AVSS nfet_05v0 L=2.4u W=2.4u nf=1 m=4
+.ends
+
+
+* expanding   symbol:  Design/rrao_cic_bms_afe_ota2_source_follower.sym # of pins=6
+** sym_path: /foss/designs/Design/rrao_cic_bms_afe_ota2_source_follower.sym
+** sch_path: /foss/designs/Design/rrao_cic_bms_afe_ota2_source_follower.sch
+.subckt rrao_cic_bms_afe_ota2_source_follower Voutn AVDD Vsense AVSS vbias_n Voutp
+*.PININFO AVSS:I AVDD:I Voutp:I Voutn:I vbias_n:I Vsense:O
+M1 AVDD Voutn net1 AVSS nfet_05v0 L=1u W=2u nf=1
+M3 net1 vbias_n AVSS AVSS nfet_05v0 L=1u W=2u nf=1
+M4 net2 vbias_n AVSS AVSS nfet_05v0 L=1u W=2u nf=1
+M2 AVDD Voutp net2 AVSS nfet_05v0 L=1u W=2u nf=1
+M5 AVSS AVSS AVSS AVSS nfet_05v0 L=1u W=2u nf=1 m=2
+XR1 net1 net3 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=5e-6
+XR2 net3 Vsense AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=5e-6
+XR3 Vsense net4 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=5e-6
+XR4 net4 net2 AVSS ppolyf_u_1k_6p0 r_width=1e-6 r_length=5e-6
+.ends
+
