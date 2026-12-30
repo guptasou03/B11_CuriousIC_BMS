@@ -90,9 +90,11 @@ pins:
     io_type: analog
     secondary_esd: false
   - name: B11_BMS_VINN_CH2
-    io_type: bidirectional
+    io_type: analog
+    secondary_esd: false
   - name: B11_BMS_VINP_CH2
-    io_type: bidirectional
+    io_type: analog
+    secondary_esd: false
   - name: B11_BMS_EN_EIS
     io_type: input_cmos
   - name: B11_BMS_EIS_RESET
