@@ -1,0 +1,1104 @@
+
+Circuit 1 cell ppolyf_u_1k_6p0 and Circuit 2 cell ppolyf_u_1k_6p0 are black boxes.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u_1k_6p0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u_1k_6p0                 |Circuit 2: ppolyf_u_1k_6p0                 
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u_1k_6p0 and ppolyf_u_1k_6p0 are equivalent.
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0fF are black boxes.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_mim_2f0fF is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0fF                   
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0fF are equivalent.
+Flattening unmatched subcell DS_cic_bms_afe_iadc_chopper in circuit DS_cic_bms_CCIA_IA (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch in circuit DS_cic_bms_CCIA_IA (1)(4 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_quantizer_inv1x in circuit DS_cic_bms_CCIA_IA (1)(4 instances)
+Flattening unmatched subcell DS_cic_bms_CCIA_IA_CMFB in circuit DS_cic_bms_CCIA_IA (1)(1 instance)
+Flattening unmatched subcell DS_cic_bms_CCIA_IA_CMFB_res_divider in circuit DS_cic_bms_CCIA_IA (1)(1 instance)
+Flattening unmatched subcell DS_cic_bms_CCIA_IA_biasing_ckt in circuit DS_cic_bms_CCIA_IA (1)(1 instance)
+Flattening unmatched subcell DS_cic_bms_CCIA_IA_gm1 in circuit DS_cic_bms_CCIA_IA (1)(1 instance)
+Flattening unmatched subcell DS_cic_bms_CCIA_IA_gm2 in circuit DS_cic_bms_CCIA_IA (1)(1 instance)
+Flattening unmatched subcell DS_cic_bms_CCIA_IA_miller_cap in circuit DS_cic_bms_CCIA_IA (1)(2 instances)
+Flattening unmatched subcell DS_cic_bms_CCIA_IA_nulling_resistor in circuit DS_cic_bms_CCIA_IA (1)(2 instances)
+
+Class DS_cic_bms_CCIA_IA (0):  Merged 147 parallel devices.
+Class DS_cic_bms_CCIA_IA (0):  Merged 2 series devices.
+Class DS_cic_bms_CCIA_IA (1):  Merged 6 parallel devices.
+Class DS_cic_bms_CCIA_IA (1):  Merged 2 series devices.
+Subcircuit summary:
+Circuit 1: DS_cic_bms_CCIA_IA              |Circuit 2: DS_cic_bms_CCIA_IA              
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (84->17)                         |pfet_05v0 (76->17)                         
+nfet_05v0 (102->22)                        |nfet_05v0 (102->22)                        
+ppolyf_u_1k_6p0 (6->4)                     |ppolyf_u_1k_6p0 (6->4)                     
+cap_mim_2f0_m4m5_noshield (2)              |cap_mim_2f0fF (2)                          
+Number of devices: 45                      |Number of devices: 45                      
+Number of nets: 29                         |Number of nets: 29                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: DS_cic_bms_CCIA_IA              |Circuit 2: DS_cic_bms_CCIA_IA              
+-------------------------------------------|-------------------------------------------
+vcom                                       |vcom                                       
+vinp                                       |vinp                                       
+vinn                                       |vinn                                       
+von                                        |von                                        
+vop                                        |vop                                        
+vbias                                      |(no pin, node is vbias)                    
+AVSS                                       |AVSS                                       
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+phi1                                       |phi1                                       
+phi2                                       |phi2                                       
+AVDD                                       |AVDD                                       
+i_5uA                                      |i_5uA                                      
+---------------------------------------------------------------------------------------
+Cell pin lists for DS_cic_bms_CCIA_IA and DS_cic_bms_CCIA_IA altered to match.
+Device classes DS_cic_bms_CCIA_IA and DS_cic_bms_CCIA_IA are equivalent.
+Flattening unmatched subcell pfet$3$VAR1 in circuit NS_CCIA_DSL_OTA (0)(3 instances)
+Flattening unmatched subcell nfet$19 in circuit NS_CCIA_DSL_OTA (0)(8 instances)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$9 in circuit NS_CCIA_DSL_OTA (0)(2 instances)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$1$1 in circuit NS_CCIA_DSL_OTA (0)(2 instances)
+Flattening unmatched subcell pfet$1$7 in circuit NS_CCIA_DSL_OTA (0)(1 instance)
+Flattening unmatched subcell pfet$VAR1 in circuit NS_CCIA_DSL_OTA (0)(3 instances)
+Flattening unmatched subcell pfet$2$8 in circuit NS_CCIA_DSL_OTA (0)(1 instance)
+Flattening unmatched subcell nfet$5$VAR1 in circuit NS_CCIA_DSL_OTA (0)(15 instances)
+Flattening unmatched subcell pfet$3$7 in circuit NS_CCIA_DSL_OTA (0)(3 instances)
+Flattening unmatched subcell nfet$5$3 in circuit NS_CCIA_DSL_OTA (0)(15 instances)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$1$VAR1 in circuit NS_CCIA_DSL_OTA (0)(2 instances)
+Flattening unmatched subcell pfet$15 in circuit NS_CCIA_DSL_OTA (0)(3 instances)
+Flattening unmatched subcell pfet$1$VAR1 in circuit NS_CCIA_DSL_OTA (0)(1 instance)
+Flattening unmatched subcell nfet$VAR1 in circuit NS_CCIA_DSL_OTA (0)(8 instances)
+Flattening unmatched subcell pfet$2$VAR1 in circuit NS_CCIA_DSL_OTA (0)(1 instance)
+
+Class NS_CCIA_DSL_OTA (0):  Merged 50 parallel devices.
+Class NS_CCIA_DSL_OTA (0):  Merged 4 series devices.
+Class NS_CCIA_DSL_OTA (1):  Merged 2 parallel devices.
+Class NS_CCIA_DSL_OTA (1):  Merged 4 series devices.
+Subcircuit summary:
+Circuit 1: NS_CCIA_DSL_OTA                 |Circuit 2: NS_CCIA_DSL_OTA                 
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (16->5)                          |pfet_05v0 (16->5)                          
+nfet_05v0 (46->7)                          |nfet_05v0 (46->7)                          
+ppolyf_u_1k_6p0 (6->2)                     |ppolyf_u_1k_6p0 (6->2)                     
+Number of devices: 14                      |Number of devices: 14                      
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: NS_CCIA_DSL_OTA                 |Circuit 2: NS_CCIA_DSL_OTA                 
+-------------------------------------------|-------------------------------------------
+vinp                                       |vinp                                       
+vinn                                       |vinn                                       
+von                                        |von                                        
+vop                                        |vop                                        
+ibias                                      |ibias                                      
+vbias_n                                    |(no pin, node is vbias_n)                  
+Vsense                                     |(no pin, node is Vsense)                   
+AVSS                                       |AVSS                                       
+AVDD                                       |AVDD                                       
+---------------------------------------------------------------------------------------
+Cell pin lists for NS_CCIA_DSL_OTA and NS_CCIA_DSL_OTA altered to match.
+Device classes NS_CCIA_DSL_OTA and NS_CCIA_DSL_OTA are equivalent.
+Flattening unmatched subcell pfet$9$VAR1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$1$2 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$3$4$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$3$1$2$4 in circuit DS_cic_bms_CCIA (0)(4 instances)
+Flattening unmatched subcell nfet$2$1$2$3 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$1$6$VAR1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$1$6 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$7$3 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$4$2 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$6$2$2 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$3$4$2 in circuit DS_cic_bms_CCIA (0)(4 instances)
+Flattening unmatched subcell pfet$5$2$3 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$2$4$2 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$5$2$VAR1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$10$3 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$2$6$5 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$8$4 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell cap_mim$8$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$2$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$4$2$2 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$2$2$VAR1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$3$2$1$7 in circuit DS_cic_bms_CCIA (0)(4 instances)
+Flattening unmatched subcell pfet$2$2$6 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$2$2$1$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$3$6$1 in circuit DS_cic_bms_CCIA (0)(4 instances)
+Flattening unmatched subcell pfet$2$7$4 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$9$3 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$3$2 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$4$3$VAR1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$5$2$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$4$3$2 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$3$3$2$1 in circuit DS_cic_bms_CCIA (0)(4 instances)
+Flattening unmatched subcell nfet$2$3$2 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$6$VAR1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$9 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$10$VAR1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$2$6$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell cap_mim$7$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$3$5$1 in circuit DS_cic_bms_CCIA (0)(4 instances)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$1$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$1$5 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$3$3$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$1$5$VAR1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$2$1$1$5 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$3$1$1 in circuit DS_cic_bms_CCIA (0)(4 instances)
+Flattening unmatched subcell pfet$13$6 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$12$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$6$5 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$4$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$3$4$1 in circuit DS_cic_bms_CCIA (0)(4 instances)
+Flattening unmatched subcell nfet$2$4$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$6$1$4 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$5$1$5 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$5$1$VAR1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$2$2 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$2$3$5 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$3$2$2$2 in circuit DS_cic_bms_CCIA (0)(4 instances)
+Flattening unmatched subcell nfet$4$3$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$2$2$2$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$2$3$VAR1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell cap_mim$3$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$2$5$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell cap_mim$6$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell cap_mim$4$2 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell cap_mim$5$5 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$3$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$4$2$VAR1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$3$3$1 in circuit DS_cic_bms_CCIA (0)(4 instances)
+Flattening unmatched subcell nfet$5$1$3 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell nfet$2$3$1$1 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell pfet$4$2$4 in circuit DS_cic_bms_CCIA (0)(1 instance)
+Flattening unmatched subcell DS_cic_bms_pseudo_res in circuit DS_cic_bms_CCIA (1)(2 instances)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_chopper in circuit DS_cic_bms_CCIA (1)(2 instances)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch in circuit DS_cic_bms_CCIA (1)(10 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_quantizer_inv1x in circuit DS_cic_bms_CCIA (1)(11 instances)
+Flattening unmatched subcell DS_cic_bms_CCIA_feedback_cap_60f in circuit DS_cic_bms_CCIA (1)(2 instances)
+Flattening unmatched subcell DS_cic_bms_CCIA_feedback_cap_1_74p in circuit DS_cic_bms_CCIA (1)(2 instances)
+Flattening unmatched subcell DS_cic_bms_CCIA_input_cap_1_8p in circuit DS_cic_bms_CCIA (1)(2 instances)
+
+Class DS_cic_bms_CCIA (0):  Merged 63 parallel devices.
+Subcircuit summary:
+Circuit 1: DS_cic_bms_CCIA                 |Circuit 2: DS_cic_bms_CCIA                 
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (88->25)                         |pfet_05v0 (66->25)                         
+nfet_05v0 (21)                             |nfet_05v0 (21)                             
+cap_mim_2f0_m4m5_noshield (6)              |cap_mim_2f0fF (6)                          
+DS_cic_bms_CCIA_IA (1)                     |DS_cic_bms_CCIA_IA (1)                     
+Number of devices: 53                      |Number of devices: 53                      
+Number of nets: 35                         |Number of nets: 35                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: DS_cic_bms_CCIA                 |Circuit 2: DS_cic_bms_CCIA                 
+-------------------------------------------|-------------------------------------------
+ibias_5uA                                  |ibias_5uA                                  
+vinn                                       |vinn                                       
+vinp                                       |vinp                                       
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+vcom                                       |vcom                                       
+von                                        |von                                        
+vop                                        |vop                                        
+phi1                                       |phi1                                       
+phi2                                       |phi2                                       
+AVDD                                       |AVDD                                       
+AVSS                                       |AVSS                                       
+a_n35151_19608#                            |(no pin, node is EIS_off)                  
+EIS_on                                     |EIS_on                                     
+---------------------------------------------------------------------------------------
+Cell pin lists for DS_cic_bms_CCIA and DS_cic_bms_CCIA altered to match.
+Device classes DS_cic_bms_CCIA and DS_cic_bms_CCIA are equivalent.
+Flattening unmatched subcell pfet$3$8 in circuit NS_cic_bms_ccia_dsl_int (0)(4 instances)
+Flattening unmatched subcell pfet$1$4$1 in circuit NS_cic_bms_ccia_dsl_int (0)(4 instances)
+Flattening unmatched subcell pfet$16 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$4$1$1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$5$3$1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell nfet$6$3$1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$4$2$1 in circuit NS_cic_bms_ccia_dsl_int (0)(4 instances)
+Flattening unmatched subcell nfet$2$4$1$1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$5$3$VAR1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$6$VAR1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$3$1$1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$4$3$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$3$2$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(4 instances)
+Flattening unmatched subcell nfet$5$3$1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$4$3$VAR1$1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell nfet$2$3$1$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$2$1$1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell nfet$2$2$1$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$2$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$2$2$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(4 instances)
+Flattening unmatched subcell pfet$2$1$VAR1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell nfet$4$3$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell cap_mim$1$7 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell nfet$2$6$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$14$VAR1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell cap_mim$1$5 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$7$VAR1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$10 in circuit NS_cic_bms_ccia_dsl_int (0)(4 instances)
+Flattening unmatched subcell pfet$1$3$1 in circuit NS_cic_bms_ccia_dsl_int (0)(4 instances)
+Flattening unmatched subcell pfet$3$6$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$14$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell nfet$12$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$16$VAR1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell cap_mim$1$6 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell cap_mim$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$7$5 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch$1$2$1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$1$5$VAR1$1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell nfet$2$1$2$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$1$2$1$4 in circuit NS_cic_bms_ccia_dsl_int (0)(4 instances)
+Flattening unmatched subcell pfet$1$5$1 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell nfet$3$1$7 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell nfet$2$8 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell nfet$14$4 in circuit NS_cic_bms_ccia_dsl_int (0)(1 instance)
+Flattening unmatched subcell NS_cic_bms_inst_amp_pseudo_res in circuit NS_cic_bms_ccia_dsl_int (1)(2 instances)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_chopper in circuit NS_cic_bms_ccia_dsl_int (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch in circuit NS_cic_bms_ccia_dsl_int (1)(6 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_quantizer_inv1x in circuit NS_cic_bms_ccia_dsl_int (1)(6 instances)
+Flattening unmatched subcell NS_cic_bms_inst_amp_dsl_fb_cap in circuit NS_cic_bms_ccia_dsl_int (1)(2 instances)
+Flattening unmatched subcell NS_cic_bms_inst_amp_dsl_cap in circuit NS_cic_bms_ccia_dsl_int (1)(2 instances)
+
+Class NS_cic_bms_ccia_dsl_int (0):  Merged 44 parallel devices.
+Subcircuit summary:
+Circuit 1: NS_cic_bms_ccia_dsl_int         |Circuit 2: NS_cic_bms_ccia_dsl_int         
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (60->16)                         |pfet_05v0 (48->16)                         
+nfet_05v0 (12)                             |nfet_05v0 (12)                             
+cap_mim_2f0_m4m5_noshield (4)              |cap_mim_2f0fF (4)                          
+NS_CCIA_DSL_OTA (1)                        |NS_CCIA_DSL_OTA (1)                        
+Number of devices: 33                      |Number of devices: 33                      
+Number of nets: 30                         |Number of nets: 30                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: NS_cic_bms_ccia_dsl_int         |Circuit 2: NS_cic_bms_ccia_dsl_int         
+-------------------------------------------|-------------------------------------------
+vop                                        |vop                                        
+von                                        |von                                        
+ibias_5uA                                  |ibias_5uA                                  
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+vinn                                       |vinn                                       
+vinp                                       |vinp                                       
+phi1                                       |phi1                                       
+phi2                                       |phi2                                       
+EIS_on                                     |EIS_on                                     
+AVDD                                       |AVDD                                       
+AVSS                                       |AVSS                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes NS_cic_bms_ccia_dsl_int and NS_cic_bms_ccia_dsl_int are equivalent.
+Flattening unmatched subcell nfet$17$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell cap_mim$4$2$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(10 instances)
+Flattening unmatched subcell cap_mim$4$1$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(10 instances)
+Flattening unmatched subcell pfet$2$3$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$1$3$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell pfet$16$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell cap_mim$4$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(52 instances)
+Flattening unmatched subcell pfet$14$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell nfet$6$1$2 in circuit sa_cic_bms_afe_iadc_first_int (0)(54 instances)
+Flattening unmatched subcell pfet$6$1$2 in circuit sa_cic_bms_afe_iadc_first_int (0)(4 instances)
+Flattening unmatched subcell pfet$5$1$2 in circuit sa_cic_bms_afe_iadc_first_int (0)(8 instances)
+Flattening unmatched subcell nfet$16$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$8$2 in circuit sa_cic_bms_afe_iadc_first_int (0)(16 instances)
+Flattening unmatched subcell pfet$4$1$2 in circuit sa_cic_bms_afe_iadc_first_int (0)(3 instances)
+Flattening unmatched subcell pfet$3$5$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$14$1$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$1$5$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$18$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$2$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell nfet$14$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(4 instances)
+Flattening unmatched subcell pfet$2$2$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(12 instances)
+Flattening unmatched subcell pfet$15$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$5$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell pfet$17$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell pfet$1$2$2$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(4 instances)
+Flattening unmatched subcell pfet$1$5$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell nfet$14$1$1$2$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(5 instances)
+Flattening unmatched subcell nfet$4$1$2 in circuit sa_cic_bms_afe_iadc_first_int (0)(10 instances)
+Flattening unmatched subcell pfet$3$1$3$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$15$1$1$2$1$1$2$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$4$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$1$4$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$17$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell pfet$14$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell nfet$1$5$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$4$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell pfet$7$1$3 in circuit sa_cic_bms_afe_iadc_first_int (0)(6 instances)
+Flattening unmatched subcell pfet$2$4$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell pfet$16$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$2$1$2$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(8 instances)
+Flattening unmatched subcell pfet$8$2 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell nfet$15$1$1$2$1$2$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$18$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell pfet$1$5$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$3$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(4 instances)
+Flattening unmatched subcell pfet$2$4$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$1$3$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$16$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell pfet$17$2$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell nfet$1$4$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell cap_mim$5$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell pfet$2$3$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell pfet$15$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$7$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(2 instances)
+Flattening unmatched subcell nfet$15$1$1$2$1$1$1$1$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell nfet$15$1$1$2$2$1 in circuit sa_cic_bms_afe_iadc_first_int (0)(1 instance)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_first_int_and2 in circuit sa_cic_bms_afe_iadc_first_int (1)(2 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_1000fF in circuit sa_cic_bms_afe_iadc_first_int (1)(2 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_1600fF in circuit sa_cic_bms_afe_iadc_first_int (1)(2 instances)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_vcm_switch in circuit sa_cic_bms_afe_iadc_first_int (1)(4 instances)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_vref_switch in circuit sa_cic_bms_afe_iadc_first_int (1)(2 instances)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_tg_switch in circuit sa_cic_bms_afe_iadc_first_int (1)(2 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_bstrp_switch in circuit sa_cic_bms_afe_iadc_first_int (1)(2 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_2200fF in circuit sa_cic_bms_afe_iadc_first_int (1)(2 instances)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_first_int_OTA in circuit sa_cic_bms_afe_iadc_first_int (1)(1 instance)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_first_int_OTA_gm1 in circuit sa_cic_bms_afe_iadc_first_int (1)(1 instance)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_first_int_OTA_gm2 in circuit sa_cic_bms_afe_iadc_first_int (1)(1 instance)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_first_int_OTA_miller_cap in circuit sa_cic_bms_afe_iadc_first_int (1)(2 instances)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_first_int_OTA_nulling_resistor in circuit sa_cic_bms_afe_iadc_first_int (1)(2 instances)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_first_int_OTA_bias_ckt in circuit sa_cic_bms_afe_iadc_first_int (1)(1 instance)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_first_int_OTA_CMFB in circuit sa_cic_bms_afe_iadc_first_int (1)(1 instance)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_first_int_OTA_CMFB_resistor_divider in circuit sa_cic_bms_afe_iadc_first_int (1)(1 instance)
+
+Class sa_cic_bms_afe_iadc_first_int (0):  Merged 217 parallel devices.
+Class sa_cic_bms_afe_iadc_first_int (0):  Merged 2 series devices.
+Class sa_cic_bms_afe_iadc_first_int (1):  Merged 74 parallel devices.
+Class sa_cic_bms_afe_iadc_first_int (1):  Merged 2 series devices.
+Subcircuit summary:
+Circuit 1: sa_cic_bms_afe_iadc_first_int   |Circuit 2: sa_cic_bms_afe_iadc_first_int   
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (116->28)                        |nfet_05v0 (106->28)                        
+cap_mim_2f0_m4m5_noshield (74->8)          |cap_mim_2f0fF (74->8)                      
+pfet_05v0 (82->23)                         |pfet_05v0 (58->23)                         
+nfet_06v0 (14->12)                         |nfet_06v0 (12)                             
+pfet_06v0 (8->6)                           |pfet_06v0 (6)                              
+ppolyf_u_1k_6p0 (6->4)                     |ppolyf_u_1k_6p0 (6->4)                     
+Number of devices: 81                      |Number of devices: 81                      
+Number of nets: 51                         |Number of nets: 51                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: sa_cic_bms_afe_iadc_first_int   |Circuit 2: sa_cic_bms_afe_iadc_first_int   
+-------------------------------------------|-------------------------------------------
+vop                                        |vop                                        
+von                                        |von                                        
+phi_samp                                   |phi_samp                                   
+AVDD                                       |AVDD                                       
+Dout                                       |Dout                                       
+Dout_b                                     |Dout_b                                     
+Vrefn                                      |Vrefn                                      
+Vrefp                                      |Vrefp                                      
+Vinp                                       |Vinp                                       
+Vinn                                       |Vinn                                       
+Vcm                                        |Vcm                                        
+i_5uA                                      |I_5uA                                      
+cap_mim$4$2$1$1$1_9/Cneg                   |(no pin, node is sa_cic_bms_afe_iadc_bstrp 
+AVSS                                       |AVSS                                       
+phi_int                                    |phi_int                                    
+m1_38774_17756#                            |(no pin, node is net3)                     
+m1_38639_17581#                            |(no pin, node is net4)                     
+m1_37536_31381#                            |(no pin, node is net1)                     
+m1_37536_25630#                            |(no pin, node is net2)                     
+---------------------------------------------------------------------------------------
+Cell pin lists for sa_cic_bms_afe_iadc_first_int and sa_cic_bms_afe_iadc_first_int altered to match.
+Device classes sa_cic_bms_afe_iadc_first_int and sa_cic_bms_afe_iadc_first_int are equivalent.
+
+Subcircuit summary:
+Circuit 1: cic_bms_inst_amp_top            |Circuit 2: cic_bms_inst_amp_top            
+-------------------------------------------|-------------------------------------------
+DS_cic_bms_CCIA (1)                        |DS_cic_bms_CCIA (1)                        
+NS_cic_bms_ccia_dsl_int (1)                |NS_cic_bms_ccia_dsl_int (1)                
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 15                         |Number of nets: 15                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: cic_bms_inst_amp_top            |Circuit 2: cic_bms_inst_amp_top            
+-------------------------------------------|-------------------------------------------
+vcom                                       |vcom                                       
+ibias_ccia_5uA                             |ibias_ccia_5uA                             
+ibias_dsl_5uA                              |ibias_dsl_5uA                              
+a_n5690_23393#                             |(no pin, node is dummy_15)                 
+AVSS                                       |AVSS                                       
+vinn                                       |vinn                                       
+von                                        |von                                        
+vinp                                       |vinp                                       
+AVDD                                       |AVDD                                       
+vop                                        |vop                                        
+phi1                                       |phi1                                       
+phi2                                       |phi2                                       
+EIS_on                                     |EIS_on                                     
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+---------------------------------------------------------------------------------------
+Cell pin lists for cic_bms_inst_amp_top and cic_bms_inst_amp_top altered to match.
+Device classes cic_bms_inst_amp_top and cic_bms_inst_amp_top are equivalent.
+Flattening unmatched subcell nfet$9$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(2 instances)
+Flattening unmatched subcell pfet$7$1$4 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell pfet$8$1$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell nfet$5$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(26 instances)
+Flattening unmatched subcell pfet$4$2$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(19 instances)
+Flattening unmatched subcell nfet$10$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell pfet$2$1$1$2$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell nfet$13$1$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_500fF$1$2$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell cap_mim$5 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(5 instances)
+Flattening unmatched subcell pfet$6$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(5 instances)
+Flattening unmatched subcell pfet$10 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(5 instances)
+Flattening unmatched subcell nfet$12$1$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell pfet$5$2$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(15 instances)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_tg_switch$2$3 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$3$3 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell nfet$14$3$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell pfet$2$2$3 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell nfet$1$2$3 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell pfet$9$3 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$2$3 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(10 instances)
+Flattening unmatched subcell nfet$18 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(6 instances)
+Flattening unmatched subcell pfet$3$2$1$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$1$1$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell nfet$6$2$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(4 instances)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$2$5 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(4 instances)
+Flattening unmatched subcell nfet$1$1$1$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell nfet$4$2$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(8 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_200fF$1$5$2$1$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell cap_mim$5 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(2 instances)
+Flattening unmatched subcell pfet$2$3$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_500fF$1$1$1$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell cap_mim$5 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(5 instances)
+Flattening unmatched subcell nfet$8$3 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell nfet$2$2$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(5 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_200fF$1$5$2$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell cap_mim$5 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(2 instances)
+Flattening unmatched subcell nfet$16$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(4 instances)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_tg_switch$2$1$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell pfet$9$1$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell nfet$14$1$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell pfet$3$3$1$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell nfet$1$2$1$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell pfet$2$2$1$3$1 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell nfet$1$3$2 in circuit NS_cic_bms_afe_iadc_2nd_int (0)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_ota_with_cmfb in circuit NS_cic_bms_afe_iadc_2nd_int (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_second_int_ota in circuit NS_cic_bms_afe_iadc_2nd_int (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_biasing_ckt in circuit NS_cic_bms_afe_iadc_2nd_int (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_ota2_cmfb_with_sf in circuit NS_cic_bms_afe_iadc_2nd_int (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_second_int_ota_cmfb in circuit NS_cic_bms_afe_iadc_2nd_int (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_ota2_source_follower in circuit NS_cic_bms_afe_iadc_2nd_int (1)(1 instance)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_tg_switch in circuit NS_cic_bms_afe_iadc_2nd_int (1)(4 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_500fF_2nd in circuit NS_cic_bms_afe_iadc_2nd_int (1)(2 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_200fF_2nd in circuit NS_cic_bms_afe_iadc_2nd_int (1)(2 instances)
+
+Class NS_cic_bms_afe_iadc_2nd_int (0):  Merged 176 parallel devices.
+Class NS_cic_bms_afe_iadc_2nd_int (0):  Merged 2 series devices.
+Class NS_cic_bms_afe_iadc_2nd_int (1):  Merged 14 parallel devices.
+Class NS_cic_bms_afe_iadc_2nd_int (1):  Merged 2 series devices.
+Subcircuit summary:
+Circuit 1: NS_cic_bms_afe_iadc_2nd_int     |Circuit 2: NS_cic_bms_afe_iadc_2nd_int     
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (69->26)                         |nfet_05v0 (65->26)                         
+pfet_05v0 (138->15)                        |pfet_05v0 (66->15)                         
+cap_mim_2f0_m4m5_noshield (14->4)          |cap_mim_2f0fF (14->4)                      
+ppolyf_u_1k_6p0 (4->2)                     |ppolyf_u_1k_6p0 (4->2)                     
+Number of devices: 47                      |Number of devices: 47                      
+Number of nets: 29                         |Number of nets: 29                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: NS_cic_bms_afe_iadc_2nd_int     |Circuit 2: NS_cic_bms_afe_iadc_2nd_int     
+-------------------------------------------|-------------------------------------------
+Vinn_2                                     |Vinn_2                                     
+Vinp_2                                     |Vinp_2                                     
+Vcm                                        |Vcm                                        
+m1_38624_25266#                            |(no pin, node is rrao_cic_bms_afe_iadc_ota 
+Vop                                        |Vop                                        
+Von                                        |Von                                        
+m1_36588_19453#                            |(no pin, node is net1)                     
+m1_36456_19321#                            |(no pin, node is net2)                     
+m1_36977_16849#                            |(no pin, node is net4)                     
+m1_36616_19189#                            |(no pin, node is net3)                     
+m1_36748_19057#                            |(no pin, node is net6)                     
+m1_37116_16981#                            |(no pin, node is net5)                     
+AVDD                                       |AVDD                                       
+phi_int                                    |phi_int                                    
+phi_samp                                   |phi_samp                                   
+AVSS                                       |AVSS                                       
+ibiasp_5u_int2_ota                         |ibiasp_5u_int2_ota                         
+m1_44484_20034#                            |(no pin, node is rrao_cic_bms_afe_iadc_ota 
+---------------------------------------------------------------------------------------
+Cell pin lists for NS_cic_bms_afe_iadc_2nd_int and NS_cic_bms_afe_iadc_2nd_int altered to match.
+Device classes NS_cic_bms_afe_iadc_2nd_int and NS_cic_bms_afe_iadc_2nd_int are equivalent.
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_900fF in circuit sa_cic_bms_afe_iadc_adder (1)(2 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_750fF in circuit sa_cic_bms_afe_iadc_adder (1)(2 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_500fF in circuit sa_cic_bms_afe_iadc_adder (1)(4 instances)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_vcm_switch in circuit sa_cic_bms_afe_iadc_adder (1)(12 instances)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_tg_switch in circuit sa_cic_bms_afe_iadc_adder (1)(8 instances)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_ota_with_cmfb in circuit sa_cic_bms_afe_iadc_adder (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_second_int_ota in circuit sa_cic_bms_afe_iadc_adder (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_biasing_ckt in circuit sa_cic_bms_afe_iadc_adder (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_ota2_cmfb_with_sf in circuit sa_cic_bms_afe_iadc_adder (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_second_int_ota_cmfb in circuit sa_cic_bms_afe_iadc_adder (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_ota2_source_follower in circuit sa_cic_bms_afe_iadc_adder (1)(1 instance)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_750fF_v2 in circuit sa_cic_bms_afe_iadc_adder (1)(2 instances)
+
+Class sa_cic_bms_afe_iadc_adder (0):  Merged 250 parallel devices.
+Class sa_cic_bms_afe_iadc_adder (0):  Merged 2 series devices.
+Class sa_cic_bms_afe_iadc_adder (1):  Merged 64 parallel devices.
+Class sa_cic_bms_afe_iadc_adder (1):  Merged 2 series devices.
+Subcircuit summary:
+Circuit 1: sa_cic_bms_afe_iadc_adder       |Circuit 2: sa_cic_bms_afe_iadc_adder       
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (93->42)                         |nfet_05v0 (81->42)                         
+cap_mim_2f0_m4m5_noshield (70->10)         |cap_mim_2f0fF (70->10)                     
+pfet_05v0 (162->23)                        |pfet_05v0 (78->23)                         
+ppolyf_u_1k_6p0 (4->2)                     |ppolyf_u_1k_6p0 (4->2)                     
+Number of devices: 77                      |Number of devices: 77                      
+Number of nets: 43                         |Number of nets: 43                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: sa_cic_bms_afe_iadc_adder       |Circuit 2: sa_cic_bms_afe_iadc_adder       
+-------------------------------------------|-------------------------------------------
+vbias_n                                    |(no pin, node is rrao_cic_bms_afe_iadc_ota 
+ibias_5u                                   |ibiasp_5u_adder **Mismatch**               
+Vsense                                     |(no pin, node is rrao_cic_bms_afe_iadc_ota 
+AVDD                                       |AVDD                                       
+Voutp                                      |Vop_adder **Mismatch**                     
+Voutn                                      |Von_adder **Mismatch**                     
+vcmfb                                      |(no pin, node is rrao_cic_bms_afe_iadc_ota 
+Vinp2                                      |Vinp2                                      
+Vinn2                                      |Vinn2                                      
+Vinp3                                      |Vinp3                                      
+Vinn1                                      |Vinn1                                      
+Vinp1                                      |Vinp1                                      
+Vinn3                                      |Vinn3                                      
+Vinp4                                      |Vinp4                                      
+Vinn4                                      |Vinn4                                      
+phi_samp                                   |phi_samp                                   
+AVSS                                       |AVSS                                       
+Vinp                                       |(no pin, node is net7)                     
+Vinn                                       |(no pin, node is net5)                     
+phi_add                                    |phi_add                                    
+Vcm                                        |Vcm                                        
+---------------------------------------------------------------------------------------
+Cell pin lists for sa_cic_bms_afe_iadc_adder and sa_cic_bms_afe_iadc_adder altered to match.
+Device classes sa_cic_bms_afe_iadc_adder and sa_cic_bms_afe_iadc_adder are equivalent.
+Flattening unmatched subcell nfet$2$4 in circuit sa_cic_bms_afe_iadc_quantizer (0)(2 instances)
+Flattening unmatched subcell pfet$8 in circuit sa_cic_bms_afe_iadc_quantizer (0)(6 instances)
+Flattening unmatched subcell nfet$11 in circuit sa_cic_bms_afe_iadc_quantizer (0)(3 instances)
+Flattening unmatched subcell pfet$2$6 in circuit sa_cic_bms_afe_iadc_quantizer (0)(4 instances)
+Flattening unmatched subcell nfet$1 in circuit sa_cic_bms_afe_iadc_quantizer (0)(6 instances)
+Flattening unmatched subcell pfet$1$2 in circuit sa_cic_bms_afe_iadc_quantizer (0)(4 instances)
+
+Class sa_cic_bms_afe_iadc_quantizer (0):  Merged 20 parallel devices.
+Subcircuit summary:
+Circuit 1: sa_cic_bms_afe_iadc_quantizer   |Circuit 2: sa_cic_bms_afe_iadc_quantizer   
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (13->11)                         |nfet_05v0 (11)                             
+pfet_05v0 (28->10)                         |pfet_05v0 (14->10)                         
+Number of devices: 21                      |Number of devices: 21                      
+Number of nets: 14                         |Number of nets: 14                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: sa_cic_bms_afe_iadc_quantizer   |Circuit 2: sa_cic_bms_afe_iadc_quantizer   
+-------------------------------------------|-------------------------------------------
+Vinn                                       |Vinn                                       
+Vinp                                       |Vinp                                       
+Vop                                        |(no pin, node is Vop)                      
+Von                                        |(no pin, node is Von)                      
+AVDD                                       |AVDD                                       
+Vop_b                                      |(no pin, node is Vop_b)                    
+Von_b                                      |(no pin, node is Von_b)                    
+AVSS                                       |AVSS                                       
+CLK                                        |CLK                                        
+Dout                                       |Dout                                       
+Dout_b                                     |Dout_b                                     
+---------------------------------------------------------------------------------------
+Cell pin lists for sa_cic_bms_afe_iadc_quantizer and sa_cic_bms_afe_iadc_quantizer altered to match.
+Device classes sa_cic_bms_afe_iadc_quantizer and sa_cic_bms_afe_iadc_quantizer are equivalent.
+
+Circuit 1 cell ppolyf_u and Circuit 2 cell ppolyf_u are black boxes.
+Warning: Equate pins:  cell ppolyf_u is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u                        |Circuit 2: ppolyf_u                        
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u and ppolyf_u are equivalent.
+
+Subcircuit summary:
+Circuit 1: sec_esd                         |Circuit 2: sec_esd                         
+-------------------------------------------|-------------------------------------------
+diode_pd2nw_06v0 (1)                       |diode_pd2nw_06v0 (1)                       
+ppolyf_u (1)                               |ppolyf_u (1)                               
+diode_nd2ps_06v0 (1)                       |diode_nd2ps_06v0 (1)                       
+Number of devices: 3                       |Number of devices: 3                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sec_esd                         |Circuit 2: sec_esd                         
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+PAD                                        |PAD                                        
+DVDD                                       |DVDD                                       
+CORE                                       |CORE                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sec_esd and sec_esd are equivalent.
+
+Circuit 1 cell rm1 and Circuit 2 cell rm1 are black boxes.
+Warning: Equate pins:  cell rm1 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell rm1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: rm1                             |Circuit 2: rm1                             
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes rm1 and rm1 are equivalent.
+Flattening unmatched subcell CIC_BMS_CORE in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell CIC_BMS_TOP$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$2$2 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell nfet$6$2 in circuit CIC_BMS_TOP (0)(77 instances)
+Flattening unmatched subcell pfet$11 in circuit CIC_BMS_TOP (0)(14 instances)
+Flattening unmatched subcell pfet$5$1$1 in circuit CIC_BMS_TOP (0)(15 instances)
+Flattening unmatched subcell pfet$2$3 in circuit CIC_BMS_TOP (0)(29 instances)
+Flattening unmatched subcell nfet$10 in circuit CIC_BMS_TOP (0)(44 instances)
+Flattening unmatched subcell nfet$5$1 in circuit CIC_BMS_TOP (0)(26 instances)
+Flattening unmatched subcell nfet$1$2$2$1 in circuit CIC_BMS_TOP (0)(6 instances)
+Flattening unmatched subcell pfet$1$1$1 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell cap_mim$1$1$1 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell nfet$2$1$3 in circuit CIC_BMS_TOP (0)(3 instances)
+Flattening unmatched subcell nfet$2$1$1$1 in circuit CIC_BMS_TOP (0)(5 instances)
+Flattening unmatched subcell pfet in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell nfet$6$1$1 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell pfet$4$4 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell pfet$7$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$1$1$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$1 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell pfet$4$1$1$1 in circuit CIC_BMS_TOP (0)(19 instances)
+Flattening unmatched subcell nfet$1$1$3 in circuit CIC_BMS_TOP (0)(13 instances)
+Flattening unmatched subcell cap_mim$10 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell pfet$3$1$2$1 in circuit CIC_BMS_TOP (0)(10 instances)
+Flattening unmatched subcell cap_mim$8 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell nfet$1$2$1$5 in circuit CIC_BMS_TOP (0)(7 instances)
+Flattening unmatched subcell nfet$1$1 in circuit CIC_BMS_TOP (0)(13 instances)
+Flattening unmatched subcell pfet$2$1$1 in circuit CIC_BMS_TOP (0)(9 instances)
+Flattening unmatched subcell nfet$4$1$1 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell nfet$17 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell pfet$18 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell cap_mim$6 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell pfet$2$1$1$1$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$3$5 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$6 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$10 in circuit CIC_BMS_TOP (0)(24 instances)
+Flattening unmatched subcell nfet$2$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$2$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$4$1 in circuit CIC_BMS_TOP (0)(6 instances)
+Flattening unmatched subcell cap_mim$5$3 in circuit CIC_BMS_TOP (0)(6 instances)
+Flattening unmatched subcell nfet$1$6$1$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$1 in circuit CIC_BMS_TOP (0)(29 instances)
+Flattening unmatched subcell nfet$2$1$2$2 in circuit CIC_BMS_TOP (0)(15 instances)
+Flattening unmatched subcell nfet$1$1$1 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$3$1$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$15 in circuit CIC_BMS_TOP (0)(6 instances)
+Flattening unmatched subcell cap_mim$4 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_1000fF$5$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell cap_mim$3 in circuit CIC_BMS_TOP (0)(10 instances)
+Flattening unmatched subcell pfet$6 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$2$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$3$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$9 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$14 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$5$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$2$1$5 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$4 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell nfet$7$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$7$1$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$5$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell cap_mim$5$1 in circuit CIC_BMS_TOP (0)(6 instances)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$2$4 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$4$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$3$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$12 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell nfet$1$1$1$1$5 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$4$3$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$3$5 in circuit CIC_BMS_TOP (0)(3 instances)
+Flattening unmatched subcell nfet$1$1$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$4$1$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$2$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$4 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell nfet$7 in circuit CIC_BMS_TOP (0)(44 instances)
+Flattening unmatched subcell pfet$6$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell cap_mim$5$1$4 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$12 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$2 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell pfet$10$1 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell nfet$11$5 in circuit CIC_BMS_TOP (0)(6 instances)
+Flattening unmatched subcell pfet$3$1$2$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$1$1$1$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$1$3 in circuit CIC_BMS_TOP (0)(14 instances)
+Flattening unmatched subcell pfet$3$1$1$1$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell cap_mim in circuit CIC_BMS_TOP (0)(27 instances)
+Flattening unmatched subcell nfet$1$1$2$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$3$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$1$1$1$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$3$3 in circuit CIC_BMS_TOP (0)(3 instances)
+Flattening unmatched subcell pfet$4$1$1$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell pfet$3$1$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_200fF$1$1$1$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell cap_mim$3 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell nfet$3$1$6 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$5 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$1$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$1$2$6 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$1$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$1$2 in circuit CIC_BMS_TOP (0)(13 instances)
+Flattening unmatched subcell pfet$3$2$1$6 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$1$1$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$1$2$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$1$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$8$1$1$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$6$1 in circuit CIC_BMS_TOP (0)(77 instances)
+Flattening unmatched subcell pfet$3$2$5 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$1$1$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$6$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$3$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$4$3 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell cap_mim$9 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$1$1 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell nfet$3$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$3$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$2$5 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$3 in circuit CIC_BMS_TOP (0)(6 instances)
+Flattening unmatched subcell nfet$2$1$1$2 in circuit CIC_BMS_TOP (0)(9 instances)
+Flattening unmatched subcell nfet$5$1$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$1$2$4 in circuit CIC_BMS_TOP (0)(20 instances)
+Flattening unmatched subcell pfet$4$2$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$19 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell nfet$11$1 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$1 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell pfet$3$2$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$4$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_tg_switch$2$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$2$1$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$3$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$2$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$9$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$14$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$2$1$6 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$3$1 in circuit CIC_BMS_TOP (0)(24 instances)
+Flattening unmatched subcell pfet$2$4 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell nfet$1$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$4$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell cap_mim$7 in circuit CIC_BMS_TOP (0)(27 instances)
+Flattening unmatched subcell nfet$3$1$2 in circuit CIC_BMS_TOP (0)(3 instances)
+Flattening unmatched subcell nfet$1$3$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$1$1$1$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$5 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell pfet$3$3$6 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$11 in circuit CIC_BMS_TOP (0)(24 instances)
+Flattening unmatched subcell nfet$2$1$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$4$2 in circuit CIC_BMS_TOP (0)(6 instances)
+Flattening unmatched subcell cap_mim$5$4 in circuit CIC_BMS_TOP (0)(6 instances)
+Flattening unmatched subcell nfet$1$2$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$9$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$2 in circuit CIC_BMS_TOP (0)(29 instances)
+Flattening unmatched subcell pfet$7$1 in circuit CIC_BMS_TOP (0)(5 instances)
+Flattening unmatched subcell nfet$12$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$16 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$2$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$7 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell nfet$17$1 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_200fF$1$1$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell cap_mim$3 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell nfet$1$3$1$2 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell pfet$2$1$1$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$1$3$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$5$3$4$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$3$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$5 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell nfet$7$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$1$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$8 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell cap_mim$5$2 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell pfet$5$2 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell nfet in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$13 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell pfet$4$1$5 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$3$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$1$1$1$6 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$3$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$14 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$8$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$2$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$5 in circuit CIC_BMS_TOP (0)(8 instances)
+Flattening unmatched subcell nfet$7$3$4$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$8 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$13 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$5$1$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$2$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$10$2 in circuit CIC_BMS_TOP (0)(5 instances)
+Flattening unmatched subcell pfet$3$1$2$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$1$1$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$10$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$1$1$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$6$1$1 in circuit CIC_BMS_TOP (0)(5 instances)
+Flattening unmatched subcell nfet$12 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell pfet$2$1$3$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell cap_mim$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$3$4 in circuit CIC_BMS_TOP (0)(6 instances)
+Flattening unmatched subcell pfet$4$1$1$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$2$2$1 in circuit CIC_BMS_TOP (0)(3 instances)
+Flattening unmatched subcell pfet$3 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$3$1$3 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell pfet$1$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$6 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$7$1$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$6$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$3$1$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$1 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell nfet$1$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$1$3 in circuit CIC_BMS_TOP (0)(3 instances)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$1$2$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$4$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$5 in circuit CIC_BMS_TOP (0)(45 instances)
+Flattening unmatched subcell nfet$9$1$1 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$2$7 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$1$1$1$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$13$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$6$1$3 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell nfet$3$2 in circuit CIC_BMS_TOP (0)(3 instances)
+Flattening unmatched subcell nfet$8$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell cap_mim$1$2 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell nfet$3$1$5 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$8$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$4$3$4$1 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell nfet$1$3$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$3$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$1$1$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$12$1$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$1$2$5 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell ppolyf_u_high_Rs_resistor$2 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$3$2$1$5 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$10$1$1 in circuit CIC_BMS_TOP (0)(3 instances)
+Flattening unmatched subcell nfet$4$5 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$1$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$4$1$3 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$3$2$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$5 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_1000fF$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell cap_mim$2 in circuit CIC_BMS_TOP (0)(4 instances)
+Flattening unmatched subcell cap_mim$1$1 in circuit CIC_BMS_TOP (0)(6 instances)
+Flattening unmatched subcell pfet$4$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$6$3$4$1 in circuit CIC_BMS_TOP (0)(3 instances)
+Flattening unmatched subcell pfet$2$2$4 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$1$3$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$5$1$1 in circuit CIC_BMS_TOP (0)(2 instances)
+Flattening unmatched subcell pfet$4$2$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$2$6 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_tg_switch$2$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$2$2$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$1$2$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$9$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$14$2$1 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pfet$3$3$2 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell nfet$4$3 in circuit CIC_BMS_TOP (0)(1 instance)
+Flattening unmatched subcell pkr_cic_bms_afe_mux_4x2 in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_tg_switch in circuit CIC_BMS_TOP (1)(8 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_quantizer_inv1x in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_buffer in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_tg_switch in circuit CIC_BMS_TOP (1)(4 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_quantizer_inv1x in circuit CIC_BMS_TOP (1)(6 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_buffer_ota in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_dsm in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell DS_cic_bms_afe_iadc_dsm_loop_filter in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell NS_cic_bms_afe_iadc_3rd_int in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_ota_with_cmfb in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_second_int_ota in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_biasing_ckt in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_ota2_cmfb_with_sf in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_second_int_ota_cmfb in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_ota2_source_follower in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_tg_switch in circuit CIC_BMS_TOP (1)(4 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_1000fF_3rd in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell sa_cic_bms_afe_iadc_mimcap_200fF_3rd in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_non_overlapping_clk in circuit CIC_BMS_TOP (1)(3 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_inv_1x in circuit CIC_BMS_TOP (1)(27 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_nand in circuit CIC_BMS_TOP (1)(12 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_delay_block_3n in circuit CIC_BMS_TOP (1)(6 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_inv_1x in circuit CIC_BMS_TOP (1)(24 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_delay_3n_cap in circuit CIC_BMS_TOP (1)(18 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_delay_block_5V in circuit CIC_BMS_TOP (1)(6 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_delay_cap in circuit CIC_BMS_TOP (1)(24 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_inv_1x in circuit CIC_BMS_TOP (1)(36 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_inv_2x in circuit CIC_BMS_TOP (1)(12 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_inv_4x in circuit CIC_BMS_TOP (1)(3 instances)
+Flattening unmatched subcell current_gen in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell pkr_cic_bms_afe_EIS in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell pkr_eis_DAC_buffer_w_bias in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell pkr_cic_bms_afe_eis_buffer in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_biasing_ckt in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell pkr_eis_control_logic in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell SG_B11_cic_bms_afe_nand in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_inv_1x in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell pkr_cic_bms_afe_eis_2c_DAC in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell pkr_eis_2c_DAC in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell rrao_cic_bms_afe_iadc_vref_switch in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell pkr_eis_2c_DAC_cap in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_vcm_switch in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_tg_switch_EIS in circuit CIC_BMS_TOP (1)(3 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_non_overlapping_clk in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell SG_B11_cic_bms_afe_inv_1x in circuit CIC_BMS_TOP (1)(9 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_nand in circuit CIC_BMS_TOP (1)(4 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_delay_block_3n in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_inv_1x in circuit CIC_BMS_TOP (1)(8 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_delay_3n_cap in circuit CIC_BMS_TOP (1)(6 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_delay_block_5V in circuit CIC_BMS_TOP (1)(2 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_delay_cap in circuit CIC_BMS_TOP (1)(8 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_inv_1x in circuit CIC_BMS_TOP (1)(12 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_inv_2x in circuit CIC_BMS_TOP (1)(4 instances)
+Flattening unmatched subcell SG_B11_cic_bms_afe_inv_4x in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell pkr_cic_bms_afe_mux_4x1 in circuit CIC_BMS_TOP (1)(1 instance)
+Flattening unmatched subcell rr_cic_bms_afe_iadc_tg_switch in circuit CIC_BMS_TOP (1)(6 instances)
+
+Class CIC_BMS_TOP (0):  Merged 1142 parallel devices.
+Class CIC_BMS_TOP (0):  Merged 4 series devices.
+Class CIC_BMS_TOP (1):  Merged 40 parallel devices.
+Class CIC_BMS_TOP (1):  Merged 4 series devices.
+Subcircuit summary:
+Circuit 1: CIC_BMS_TOP                     |Circuit 2: CIC_BMS_TOP                     
+-------------------------------------------|-------------------------------------------
+sec_esd (4)                                |sec_esd (4)                                
+pfet_05v0 (886->274)                       |pfet_05v0 (401->274)                       
+nfet_05v0 (724->273)                       |nfet_05v0 (630->273)                       
+cap_mim_2f0_m4m5_noshield (145->66)        |cap_mim_2f0fF (145->66)                    
+sa_cic_bms_afe_iadc_first_int (1)          |sa_cic_bms_afe_iadc_first_int (1)          
+ppolyf_u_1k_6p0 (13->9)                    |ppolyf_u_1k_6p0 (13->9)                    
+cic_bms_inst_amp_top (2)                   |cic_bms_inst_amp_top (2)                   
+NS_cic_bms_afe_iadc_2nd_int (1)            |NS_cic_bms_afe_iadc_2nd_int (1)            
+sa_cic_bms_afe_iadc_adder (1)              |sa_cic_bms_afe_iadc_adder (1)              
+sa_cic_bms_afe_iadc_quantizer (1)          |sa_cic_bms_afe_iadc_quantizer (1)          
+rm1 (20)                                   |rm1 (20)                                   
+Number of devices: 652                     |Number of devices: 652                     
+Number of nets: 359                        |Number of nets: 359                        
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: CIC_BMS_TOP                     |Circuit 2: CIC_BMS_TOP                     
+-------------------------------------------|-------------------------------------------
+B11_BMS_AVSS                               |B11_BMS_AVSS                               
+B11_BMS_AVDD                               |B11_BMS_AVDD                               
+B11_BMS_ATB_SEL_0                          |B11_BMS_ATB_SEL_0                          
+B11_BMS_EN_EIS                             |B11_BMS_EN_EIS                             
+B11_BMS_VCM                                |B11_BMS_VCM                                
+B11_BMS_CH_SEL                             |B11_BMS_CH_SEL                             
+B11_BMS_DOUT                               |B11_BMS_DOUT                               
+B11_BMS_VREFP                              |B11_BMS_VREFP                              
+B11_BMS_CLKIN                              |B11_BMS_CLKIN                              
+B11_BMS_CLK_EIS                            |B11_BMS_CLK_EIS                            
+B11_BMS_ATB_SEL_1                          |B11_BMS_ATB_SEL_1                          
+B11_BMS_EIS_RESET                          |B11_BMS_EIS_RESET                          
+B11_BMS_VINP_CH2                           |B11_BMS_VINP_CH2                           
+B11_BMS_VINN_CH2                           |B11_BMS_VINN_CH2                           
+B11_BMS_VINP_CH1                           |B11_BMS_VINP_CH1                           
+B11_BMS_VINN_CH1                           |B11_BMS_VINN_CH1                           
+B11_BMS_ATB_SEL_0_PD                       |B11_BMS_ATB_SEL_0_PD                       
+B11_BMS_ATB_SEL_0_PU                       |B11_BMS_ATB_SEL_0_PU                       
+B11_BMS_ATB_SEL_1_PD                       |B11_BMS_ATB_SEL_1_PD                       
+B11_BMS_ATB_SEL_1_PU                       |B11_BMS_ATB_SEL_1_PU                       
+B11_BMS_CH_SEL_PD                          |B11_BMS_CH_SEL_PD                          
+B11_BMS_CH_SEL_PU                          |B11_BMS_CH_SEL_PU                          
+B11_BMS_CLKIN_PD                           |B11_BMS_CLKIN_PD                           
+B11_BMS_CLKIN_PU                           |B11_BMS_CLKIN_PU                           
+B11_BMS_CLK_EIS_PD                         |B11_BMS_CLK_EIS_PD                         
+B11_BMS_CLK_EIS_PU                         |B11_BMS_CLK_EIS_PU                         
+B11_BMS_CLK_FCHOP_PD                       |B11_BMS_CLK_FCHOP_PD                       
+B11_BMS_CLK_FCHOP_PU                       |B11_BMS_CLK_FCHOP_PU                       
+B11_BMS_DOUT_PD                            |B11_BMS_DOUT_PD                            
+B11_BMS_DOUT_PU                            |B11_BMS_DOUT_PU                            
+B11_BMS_D_EIS_PD                           |B11_BMS_D_EIS_PD                           
+B11_BMS_D_EIS_PU                           |B11_BMS_D_EIS_PU                           
+B11_BMS_EIS_RESET_PD                       |B11_BMS_EIS_RESET_PD                       
+B11_BMS_EIS_RESET_PU                       |B11_BMS_EIS_RESET_PU                       
+B11_BMS_EN_EIS_PD                          |B11_BMS_EN_EIS_PD                          
+B11_BMS_EN_EIS_PU                          |B11_BMS_EN_EIS_PU                          
+B11_BMS_IBIAS_5u                           |B11_BMS_IBIAS_5u                           
+B11_BMS_D_EIS                              |B11_BMS_D_EIS                              
+B11_BMS_ATB_IA_ADC                         |B11_BMS_ATB_IA_ADC                         
+B11_BMS_CLK_FCHOP                          |B11_BMS_CLK_FCHOP                          
+B11_BMS_DVDD                               |B11_BMS_DVDD                               
+B11_BMS_DVSS                               |B11_BMS_DVSS                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes CIC_BMS_TOP and CIC_BMS_TOP are equivalent.
+
+Final result: Circuits match uniquely.
+.
